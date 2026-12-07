@@ -1,0 +1,180 @@
+[
+  {
+    "filename": "rent_03_prs_model_tenancy_summary.txt",
+    "category": "rent_agreement",
+    "source_url": "https://prsindia.org/billtrack/the-model-tenancy-act-2021",
+    "chars": 26244,
+    "pii_scrubbed": {}
+  },
+  {
+    "filename": "bank_01_bhim_upi_terms.txt",
+    "category": "bank_upi_terms",
+    "source_url": "https://www.bhimupi.org.in/terms-conditions.html",
+    "chars": 103502,
+    "pii_scrubbed": {
+      "EMAIL": 2,
+      "ADDRESS": 1
+    }
+  },
+  {
+    "filename": "bank_02_bhim_upi_guidelines.txt",
+    "category": "bank_upi_terms",
+    "source_url": "https://www.bhimupi.org.in/files/bhim/BHIM-UPI-Guidelines.pdf",
+    "chars": 42954,
+    "pii_scrubbed": {
+      "EMAIL": 5
+    }
+  },
+  {
+    "filename": "bank_03_google_pay_india_terms.txt",
+    "category": "bank_upi_terms",
+    "source_url": "https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&ldt=buyertos&ldl=en-IN",
+    "chars": 15718,
+    "pii_scrubbed": {}
+  },
+  {
+    "filename": "bank_04_razorpay_terms.txt",
+    "category": "bank_upi_terms",
+    "source_url": "https://razorpay.com/terms/",
+    "chars": 186611,
+    "pii_scrubbed": {
+      "EMAIL": 2
+    }
+  },
+  {
+    "filename": "bank_05_axis_bank_terms.txt",
+    "category": "bank_upi_terms",
+    "source_url": "https://www.axisbank.com/terms-and-conditions",
+    "chars": 58065,
+    "pii_scrubbed": {
+      "PHONE": 2
+    }
+  },
+  {
+    "filename": "bank_06_bob_banking_terms.txt",
+    "category": "bank_upi_terms",
+    "source_url": "https://www.bankofbaroda.in/terms-and-conditions",
+    "chars": 24885,
+    "pii_scrubbed": {}
+  },
+  {
+    "filename": "ins_04_hdfc_ergo_policyholder_protection.txt",
+    "category": "insurance_policy",
+    "source_url": "https://www.hdfcergo.com/docs/default-source/policies/pphi-policy.pdf",
+    "chars": 35563,
+    "pii_scrubbed": {
+      "EMAIL": 4
+    }
+  },
+  {
+    "filename": "ins_05_acko_insurance_terms.txt",
+    "category": "insurance_policy",
+    "source_url": "https://www.acko.com/terms-and-conditions/",
+    "chars": 36957,
+    "pii_scrubbed": {}
+  },
+  {
+    "filename": "ins_06_policybazaar_legal_policies.txt",
+    "category": "insurance_policy",
+    "source_url": "https://www.policybazaar.com/legal-and-admin-policies/",
+    "chars": 165516,
+    "pii_scrubbed": {
+      "EMAIL": 13,
+      "PERSON": 1,
+      "ADDRESS": 2
+    }
+  },
+  {
+    "filename": "app_01_zomato_terms_of_service.txt",
+    "category": "app_tos",
+    "source_url": "https://www.zomato.com/policies/terms-of-service/",
+    "chars": 142261,
+    "pii_scrubbed": {
+      "EMAIL": 23,
+      "ADDRESS": 4
+    }
+  },
+  {
+    "filename": "app_02_zerodha_terms_and_conditions.txt",
+    "category": "app_tos",
+    "source_url": "https://zerodha.com/terms-and-conditions/",
+    "chars": 58556,
+    "pii_scrubbed": {}
+  },
+  {
+    "filename": "app_03_groww_terms_and_conditions.txt",
+    "category": "app_tos",
+    "source_url": "https://groww.in/terms-and-conditions",
+    "chars": 166503,
+    "pii_scrubbed": {
+      "PHONE": 1
+    }
+  },
+  {
+    "filename": "app_04_amazon_india_conditions_of_use.txt",
+    "category": "app_tos",
+    "source_url": "https://www.amazon.in/gp/help/customer/display.html?nodeId=200545940",
+    "chars": 53930,
+    "pii_scrubbed": {
+      "EMAIL": 2
+    }
+  },
+  {
+    "filename": "app_05_flipkart_terms_of_use.txt",
+    "category": "app_tos",
+    "source_url": "https://www.flipkart.com/pages/terms",
+    "chars": 163169,
+    "pii_scrubbed": {
+      "EMAIL": 8
+    }
+  },
+  {
+    "filename": "ins_07_hdfc_ergo_optima_restore_wording.txt",
+    "category": "insurance_policy",
+    "source_url": "https://customer-portal-assets.hdfcergo.com/documents/PolicyWordings_OptimaRestore-811520192624.pdf",
+    "chars": 127592,
+    "pii_scrubbed": {
+      "EMAIL": 12,
+      "PERSON": 4
+    }
+  },
+  {
+    "filename": "ins_08_hdfc_ergo_easy_health_wording.txt",
+    "category": "insurance_policy",
+    "source_url": "https://customer-portal-assets.hdfcergo.com/documents/PolicyWordings_EasyHealth-114935539788.pdf",
+    "chars": 122040,
+    "pii_scrubbed": {
+      "EMAIL": 12,
+      "PERSON": 4,
+      "ADDRESS": 1
+    }
+  },
+  {
+    "filename": "bank_07_phonepe_grievance_policy.txt",
+    "category": "bank_upi_terms",
+    "source_url": "https://www.phonepe.com/grievance-policy/",
+    "chars": 25246,
+    "pii_scrubbed": {
+      "PERSON": 8,
+      "ADDRESS": 6
+    }
+  },
+  {
+    "filename": "rent_06_legaldesk_rental_agreement.txt",
+    "category": "rent_agreement",
+    "source_url": "https://legaldesk.com/documents/rental-agreement",
+    "chars": 12378,
+    "pii_scrubbed": {
+      "EMAIL": 2
+    }
+  },
+  {
+    "filename": "rent_07_legaldesk_leave_and_license.txt",
+    "category": "rent_agreement",
+    "source_url": "https://legaldesk.com/documents/leave-and-license-agreement",
+    "chars": 7448,
+    "pii_scrubbed": {
+      "EMAIL": 2
+    }
+  }
+]

@@ -1,0 +1,1869 @@
+SOURCE_CATEGORY: bank_upi_terms
+SOURCE_URL: https://www.bhimupi.org.in/files/bhim/BHIM-UPI-Guidelines.pdf
+---
+
+Table of Content
+Section 
+Topic 
+1.
+Brand Mark
+2.
+Logo Usage
+3.
+UPI ID
+4.
+UPI PIN
+5.
+UPI QR
+6.
+UPI Onboarding Process: Consumer Journey
+7.
+Communication Guidelines
+If after reading the branding guidelines, you still 
+haven’t found the answer to your query,
+please contact us on: [EMAIL_1]
+The required logos or logo unit can be downloaded
+from the Knowledge Centre of the NPCI website.
+Direct Link: https://www.npci.org.in/npci-in-news/knowledge-centre
+
+Brand Mark & Usage
+
+
+Say hello to BHIM UPI, your one-stop payments solution and interface. 
+With one app and one tap, you can perform multiple actions easily and in a 
+hassle-free manner. Link multiple bank accounts, perform direct 
+bank-to-bank transfers, send and receive money, get instant alerts.
+It's safe. It's secure. It's seamless. It's BHIM UPI.
+
+UNIFIED PAYMENTS INTERFACE
+(UPI ID, UPI PIN, UPI FEATURES)
+BHIM UPI Brand Mark is used by the ecosystem involving NPCI, BHIM, Banks, Non-Banking Partners, Merchants, Third Party Partners and PPI 
+Players for using UPI based money transfer services. The brand mark to be used as follows:
+y
+BHIM logo to be used for promoting BHIM application only
+y
+Powered by UPI unit to be used by the ecosystem for the page(s) or screen(s) whereby the transaction is being processed using UPI platform
+y
+)/04<70SVNV\UP[[VIL\ZLKI`[OLLJVZ`Z[LTHZHUHJJLW[HUJLTHYRHJYVZZHSS[OLVUSPULVYVўPULJOHUULSVMJVTT\UPJH[PVUHUKMVY[OL
+non-transactional page(s) or screen(s) like homepage, send money, Scan & Page, request money, transaction history etc
+Brand Mark
+
+Powered by UPI Logo must be used at all places where UPI API’s are being called.
+
+
+With India heading towards a digital future and BHIM UPI 
+assisting in its growth by taking a progressive initiative to take 
+the country to a “less cash society”. The Tricolor arrows, 
+created by combining the fast-forward symbol with our 
+National flag and taking inspiration from the stance of an 
+athlete, visually captures this statement. 
+Capturing the same elements from the official NPCI logo, the 
+sharp edges of the arrows in the symbol point towards the 
+future, reflecting UPI’s accelerated commitment to the 
+country’s progress, while the curved edges negate the 
+frivolousness, brilliantly juxtaposing BHIM UPI’s 
+zorward-thinking with its nationalistic and traditional values.
+The BHIM UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+
+The BHIM UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+
+
+The BHIM UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+
+The Logo Size
+Print 31.5 mm
+Screen 40 pixels
+Screen 50 pixels
+15 pixels
+12 pixels
+UPI
+x hight
+1/2x hight
+1/2x hight
+For digital communication only: In case of space 
+constraints, the Fast-Forward symbols along with 
+UPI in text form would represent the UPI logo unit
+In such a case, the size of UPI symbol must not 
+be smaller than 12 pixels.
+76>,9,+)@
+25 pixels
+9
+The BHIM UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+
+The BHIM UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+
+For digital communication only: In case of space 
+constraints, the Fast-Forward symbols along with 
+BHIM in text form would represent the BHIM logo 
+unit In such a case, the sized of BHIM symbol 
+must not be smaller than 12 pixels.
+12 pixels
+• Print: In case of a print related communication, size of the
+BHIM logo unit must be minimum 15% in width of the layout
+or 30 mm (whichever is higher). For example, size of the
+BHIM logo unit would be 31.5 mm in width for an A4 layout.
+• Digital: In case of a digital communication, size of the
+BHIM logo unit must not be smaller than 15 pixels height X
+62 pixels width.
+
+BHIM UPI Logo
+x hight
+1/2x hight
+1/2x hight
+
+Improper Symbol Usage
+Correct Usage
+Examples of incorrect usage
+BHIM UPI logo unit or Fast-Forward symbols along 
+with BHIM UPI as text are to be used to represent 
+BHIM UPI related services. Usage of any other 
+mnemonic, icon, visual or graphic element even for 
+representational purposes is strictly prohibited.
+Changing the angle
+of the symbol
+Separating both
+symbols
+Flipping the
+symbols
+Inter-changing the
+color patterns
+Changing the color
+patterns completely
+Monocolour symbol
+9LK\JPUN[OLZPaLVM
+one of the symbols 
+Using the symbols
+as outlines.
+Usage of any graphic element
+for representation.
+Usage of any graphic element
+for representation.
+`
+Usage of any graphic element
+for representation.
+Usage of any kind of border or
+shapes to hold the
+ Fast-Forward symbol
+Merging Fast-Forward symbol
+with any merchant logo as a unit
+Merging Fast-Forward symbol
+with any Partner logo as a unit
+Merging of BHIM Logo unit
+with Partner/Merchant logo,
+to form a unit
+Merchant
+Logo
+Partner
+Logo
+Partner/Merchant
+Logo
+Merging of UPI Logo unit
+with Partner/Merchant logo,
+to form a unit
+Partner/Merchant
+Logo
+
+
+Correct Usage
+Examples of incorrect usage
+
+
+Correct Usage
+Examples of incorrect usage
+
+
+Improper Usage
+Examples of incorrect usage
+Correct Usage
+BHIM UPI
+BHIM UPI
+
+Powered by UPI Logo
+Monoromic 
+Single Color
+Logo Color Code 
+Single Color Reverse
+Reverse
+POWERED BY
+POWERED BY
+POWERED BY
+POWERED BY
+POWERED BY
+POWERED BY
+POWERED BY
+16
+
+17
+POWERED BY
+POWERED BY
+POWERED BY
+POWERED BY
+POWERED BY
+POWERED BY
+POWERED BY
+POWERED BY
+POWERED BY
+POWERED BY
+POWERED BY
+POWERED BY
+POWERED BY
+POWERED BY
+POWERED BY
+
+18
+
+19
+
+Illustrations used here are for representation purposes only.
+The proportions, space and size relationships of all 
+collaterals have been carefully developed and must 
+not be altered, redrawn, embellished or recreated in 
+any way. 
+In case of space constraints, the Fast-Forward symbol
+along with BHIM UPI in text format can be used to
+instead of the entire logo unit. If the Fast-Forward symbol
+cannot be accomodated, BHIM UPI must be written in
+uppercase text format. 
+15 pixels
+20
+UPI ID: user@upihandle
+
+21
+
+Illustrations used here are for representation purposes only.
+In case of a mobile banking application which uses services with 
+UPI technology, must use BHIM UPI logo on the home page 
+post-login in a prominent position as represented. The BHIM 
+UPI logo must also be used on the home page of the BHIM UPI 
+screen at the bottom center position as represented. 
+The said banking partner must place “Powered by UPI” logo 
+unit at the bottom center of the mobile application screen on 
+all the pages pertaining to UPI when a transaction is initiated.
+HOME PAGE (POST-LOGIN)
+12:00
+HELLO!
+Services
+BHIM UPI
+Credit
+Card
+Loan
+FD
+Shopping
+Travel
+Offers
+Property
+12:00
+Logo
+Logo
+Request
+Scan & Pay
+Set UPI PIN
+Recharge
+Offers 
+Profile
+Beneficiaries
+More
+Pay
+Manage
+Account
+Transaction
+Add Account
+HOME PAGE (BHIM UPI)
+15 pixels
+UPI ID: user@upihandle
+22
+
+Illustrations used here are for representation purposes only.
+12:00
+Logo
+Send money by 
+any UPI app
+Select Payee Address Type:
+From Account
+Payee UPI ID
+****0001-AXYZ00004562
+UPI ID
+Account No. and IFSC 
+Amount
+Description
+POWERED BY
+INITIATE TRANSACTION PAGE
+12:00
+Logo
+POWERED BY
+Transaction success
+Reference #:
+Sent to: 
+From:
+Amount:
+Transaction Date:
+CONFIRMATION PAGE
+The said banking partner must place “Powered by UPI” logo 
+unit at the bottom center of the mobile application screen on 
+Transaction/Confirmation page etc.
+25 pixels
+Powered by UPI Logo must be used at all places 
+where UPI API’s are being called.
+23
+
+24
+
+Mobile App
+The BHIM UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+Illustrations used here are for representation purposes only.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+In case of a Bank UPI PSP app which solely runs on 
+UPI as a platform, must use BHIM UPI logo on the 
+login and home screen as represented. The said 
+Bank partner must use “Powered by UPI” logo unit 
+at the bottom center of mobile application after 
+intiating a transaction. The same must remain 
+constant across all pages. The said Bank partner 
+must also mention, ‘Bank App is powered by UPI’ 
+The UPI ID of the payer should be displayed on the 
+app's homepage/payment home page. 
+The payment home page, is the page where the UPI 
+functionalities such as Send, Receive and Scan QR 
+icons are listed
+on the Play store and App store.
+12:00
+Logo
+Welcome to your 
+BHIM UPI
+mobile banking app!
+Login
+LOGIN PAGE
+HOME PAGE
+12:00
+Logo
+Your Profile
+Account No. XXXX
+XXXX
+Balance
+Request
+Send
+Scan & Pay
+Accounts
+Offers 
+Set UPI PIN
+Transactions
+More
+Pay Bills
+Mobile
+DTH
+Gas
+15 pixels
+UPI ID: user@upihandle
+25
+
+Illustrations used here are for representation purposes only.
+INITIATE TRANSACTION PAGE
+12:00
+Logo
+Send Money to
+any UPI app
+Enter UPI ID
+Account No. and IFSC 
+UPI ID
+POWERED BY
+Verify
+INITIATE TRANSACTION PAGE
+12:00
+Logo
+Enter Amount
+Registered Name:
+XXXX
+XXX1234@UPI
+Description
+(Optional)
+POWERED BY
+Pay
+CONFIRMATION PAGE
+12:00
+Logo
+POWERED BY
+Transaction success
+Reference #:
+Sent to: 
+From:
+Amount:
+Transaction Date:
+Home
+25 pixels
+Powered by UPI Logo must be used at all places where UPI API’s are being called.
+Send Money to
+any UPI app with UPI ID
+26
+
+THE LOGO USAGE:
+PAYMENT APPs 
+27
+
+The UPI ID of the payer should be displayed on the 
+app's homepage/payment home page. 
+The payment home page, is the page where the UPI 
+functionalities such as Send, Receive and Scan QR 
+icons are listed
+HOME PAGE (PAYMENT APPS) 
+12:00
+Logo
+Offers & Cashbacks
+Pay
+Add Money
+BHIM UPI
+Prepaid
+Postpaid
+Electricity
+DTH
+Movies
+Train
+Flight
+Bus
+Groceries
+Metro
+Credit Card
+Real Estate
+HOME PAGE (BHIM UPI)
+12:00
+Logo
+Your Profile
+Account No. XXXX
+Request
+Send
+Scan & Pay
+Accounts
+Offers 
+Set UPI PIN
+Transactions
+More
+Pay Bills
+Mobile
+DTH
+Gas
+15 pixels
+In case of a payment apps, which uses UPI 
+as a platform for Money Transfer and transaction fulfillment 
+services, the BHIM UPI logo must be placed on the home 
+screen of the app in prominent position as represented. The 
+BHIM UPI logo must also be used on the home page of the 
+BHIM UPI screen at the bottom center position as 
+represented. 
+Illustrations used here are for representation purposes only.
+UPI ID: user@upihandle
+UPI ID: user@upihandle
+28
+
+INITIATE TRANSACTION PAGE
+12:00
+Logo
+Send money 
+using any UPI app
+From Account
+Payee UPI ID
+****0001-AXYZ00004562
+UPI ID
+Account No. and IFSC 
+Amount
+Proceed
+12:00
+Logo
+Transaction success
+Reference #:
+Sent to: 
+From:
+Amount:
+Transaction Date:
+CONFIRMATION PAGE
+The said partner must place “Powered by UPI logo” 
+logo unit at the bottom center of the mobile application 
+screen on all the pages after initiating a transaction. 
+Illustrations used here are for representation purposes only.
+POWERED BY
+25 pixels
+Bank Logo
+POWERED BY
+25 pixels
+“Any third party UPI App integrated with bank’ SDK 
+( invoking NPCI Library) should display branding of 
+partnering bank on all the UPI Payment pages”
+Powered by UPI Logo must be used at all places 
+where UPI API’s are being called.
+29
+
+Illustrations used here are for representation purposes only.
+In case of a payment apps, which 
+Pay” services, must place BHIM UPI logo unit on 
+the top right corner of the mobile application 
+screen. The said partner must place “Powered by 
+UPI” logo unit at the bottom center of the mobile 
+SCAN & PAY PAGE 
+12:00
+Logo
+Scan any UPI QR
+12:00
+Logo
+POWERED BY
+Transaction success
+Reference #:
+Sent to: 
+From:
+Amount:
+Transaction Date:
+CONFIRMATION PAGE
+25 pixels
+Powered by UPI Logo must be used at all places 
+where UPI API’s are being called.
+30
+Refer:NPCI/UPI/OC-100/2020-21 dated February 11, 2021
+Scan any UPI QR code or any payment QR code as mandated by RBI
+The text "Scan any UPI QR" should be displayed on 
+QR scan screens within the app
+
+ONLINE MERCHANTS 
+(APP AND WEB)
+31
+
+32
+App and Mobile Web
+10:10
+Payment
+LOGO
+10:10
+Payment mode
+Select UPI
+as the payment mode
+Initiating payment request
+ for merchant service
+LOGO
+Debit Card
+Credit Card
+Netbanking 
+Pay now
+Under the UPI section, the 'Pay by any UPI app' button should be prominent option which will call for 
+UPI Intent. Intent, when clicked, should display all the registered UPI apps of the customer. 
+• Intent is currently available for Android.
+• Once intent as functionality is enabled in iOS, these 
+guidelines will be applicable for iOS devices.
+XXXX
+XXXX
+Consumer Name:
+Amount:
+Pay by any UPI app
+10:10
+Payment mode
+Select desired UPI app
+for payment
+LOGO
+Pay by any UPI app
+'X' UPI app
+'Y' UPI app
+'Y' UPI app
+'Z' UPI app
+Setup UPI AUTOPAY payment
+Select preferred UPI App
+
+Desktop Web
+ABC MERCHANT
+Select the payment mode to activate the selected plan
+Payment Mode
+Debit Card
+Netbanking 
+Credit Card
+ABC MERCHANT
+XXX.XX
+Pay through QR Code
+33
+Under the UPI section, the 'Pay by any UPI app' button should be 
+prominently visible. Once the ‘Pay by any UPI app’ button is 
+selected, the user should be able to choose from 2 options for 
+making UPI payment.
+• Option 1 - Dynamic UPI QR
+• Option 2 - UPI ID
+Or
+Pay through UPI ID
+Pay through UPI QR Code
+X
+inch
+X
+inch
+Pay by any UPI app
+UPI ID: user@upihandle
+
+THE LOGO USAGE:
+MERCHANT APP 
+(INTENT CALL AND SDK)
+34
+
+Illustrations used here are for representation purposes only.
+In case of a Merchant who uses Intent call to let the 
+consumer choose the mode of payment, BHIM UPI logo must be 
+displayed as represented.
+In any case, BHIM UPI as an option for payment, must 
+never be placed in “Others” tab. It must be placed prominently 
+INTENT CALL PAGE
+12:00
+Add Funds 
+Logo
+Pay with 
+Credit Card / Debit Card 
+Netbanking
+Pay
+35
+
+In case of a Merchant which uses SDK to let the 
+consumer choose the mode of payment, BHIM UPI 
+logo must be displayed as represented.
+In any case, BHIM UPI as an option for payment, 
+must never be placed in “Others” tab. It must be 
+placed prominently amongst all other payment 
+options. 
+The mobile application must place BHIM UPI logo unit 
+on bottom center position when selected as a 
+payment option (as represented). Post selection (after 
+initiating transaction), all pages and screens must 
+display ‘Powered by UPI’ logo unit at bottom center 
+SDK PAGE
+12:00
+Logo
+Mumbai
+Previous Recharge 
+Select Payment Method
+Add UPI ID 
+Add Bank Account 
+BHIM UPI 
+Debit Card
+Credit Card
+Enter Amount
+XXXX
+XXXX
+XXXX
+15 pixels
+Illustrations used here are for representation purposes only.
+36
+
+Illustrations used here are for representation purposes only.
+BANK SELECTION PAGE
+12:00
+Logo
+Popular Banks 
+Other Banks 
+Bank 2
+Bank 3
+Bank 1
+Bank 4
+Bank 5
+Bank 6
+POWERED BY
+12:00
+Logo
+POWERED BY
+POWERED BY
+Recharge successful
+Reference #:
+Sent to: 
+From:
+Amount:
+Transaction Date:
+CONFIRMATION PAGE
+25 pixels
+25 pixels
+Bank Logo
+“Any third party UPI App integrated with bank’ SDK 
+( invoking NPCI Library) should display branding of 
+partnering bank on all the UPI Payment pages”
+37
+
+38
+
+UPI ID 
+39
+
+What is UPI ID?
+UPI ID is your virtual identity for UPI payments. It is a single identifier for users to send and 
+receive money directly from one bank account to another. Once successfully registered on 
+UPI enable app, the suffix is predefined by the app and you can create a customised prefix 
+of your name, mobile number, date of birth, etc.
+For example – user@upihandle
+Features/Benefits
+You don’t need to remember your or receiver’s bank account details
+The prefix can be customized as per convenience
+The UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+•
+•
+40
+What is UPI ID
+UPI ID: user@upihandle
+Here, ‘user’ is prefix and ‘upihandle’ is suffix
+
+UPI ID display style:
+UPI ID of the user should always be displayed at the home page 
+below the partner apps logo.
+Font typeface: Font to be used is of the partner’s respective font 
+typeface.
+Font size: UPI ID should be clearly visible and equal to the size of 
+app logo in height.
+Font colour: On a white/light coloured background, font colour can 
+be of the respective partner brand colour. And on a dark 
+background, font colour should be white.
+And should mention the word UPI ID before the UPI ID as 
+represented below.
+The UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+App logo
+UPI ID: user@upihandle
+App logo
+UPI ID: user@upihandle
+10:10
+UPI ID: user@upihandle
+APP LOGO
+UPI ID: user@upihandle
+41
+7 pixels
+7 pixels
+
+UPI PIN
+42
+
+What is UPI PIN?
+UPI PIN is the personal identification number. Its is either 4 or 6 digit 
+passcode which a user need to set while registering on an UPI app for 
+the first time. Its a very important passcode number which is required 
+for all payment transactions. A user must remember their UPI PIN and 
+importantly not to share with anyone.
+The UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+43
+What is UPI PIN
+10:10
+Bank Account Number
+Enter UPI PIN
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+BANK
+LOGO
+PSP/ APP
+LOGO
+50 pixels
+POWERED BY
+
+Reset UPI PIN
+UPI PIN Reset:
+If anyone needs to reset their UPI PIN, go to the UPI App 
+and select ‘Reset UPI PIN’ option under Bank account 
+section, enter your debit card details and verify OTP. 
+The UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+44
+10:10
+Set UPI PIN
+10:10
+ABC SHARMA
+XXXX XXXX XXXX
+123 Bank
+IFSC Code XXXX
+Valid upto
+Last 6 digit of your Debit card
+Bank Account
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+BANK
+LOGO
+PSP/ APP
+LOGO
+BANK
+LOGO
+PSP/ APP
+LOGO
+50 pixels
+POWERED BY
+POWERED BY
+Change
+UPI PIN
+Reset
+UPI PIN
+10:10
+Bank Account Number
+10:10
+Enter OTP
+Enter New UPI PIN
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+Confirm New UPI PIN
+Bank Account Number
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+BANK
+LOGO
+PSP/ APP
+LOGO
+BANK
+LOGO
+PSP/ APP
+LOGO
+POWERED BY
+POWERED BY
+Powered by UPI Logo must be used at all places 
+where UPI API’s are being called.
+
+UPI QR
+45
+
+UPI QR
+UPI QR is another payment mode in UPI app. QR code 
+can be used to pay or receive money. Each user has 
+their respective QR code under the User Profile section. 
+They can share their QR code to receive money and to 
+pay they need to select the QR Scan option on the 
+home page and do the payment. It is easy and quick. 
+The UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+46
+10:10
+Profile
+Download 
+QR code
+Share
+QR code
+APP LOGO
+UPI ID: user@upihandle
+UPI ID: user@upihandle
+5 pixels
+
+User Profile Page
+Partner app should display user specific UPI QR code 
+under user profile page. And the term ‘UPI ID’ should 
+be used before user’s UPI ID as represented below. 
+Also user UPI ID should be mentioned below the QR 
+code.
+The UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+10:10
+Profile
+Download 
+QR code
+Share
+QR code
+APP LOGO
+UPI ID: user@upihandle
+47
+UPI ID: user@upihandle
+5 pixels
+POWERED BY
+25 pixels
+
+QR Code Scanning Page
+The UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+10:10
+Scan any UPI QR 
+48
+Refer:NPCI/UPI/OC-100/2020-21 dated February 11, 2021
+LOGO
+X
+inch
+
+SCAN & PAY
+QR Code
+X
+inch
+X
+inch
+4%
+LOGO
+UPI APP #2
+UPI APP #3
+UPI APP #5
+UPI APP #1
+UPI APP #4
+UPI APP #6
+Offline merchants (Static and Dynamic QR)
+The BHIM UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+The merchant QR design needs to be approved by NPCI (3 working days)
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+A Bank/Partner/Merchant must use BHIM UPI logo 
+in all of its communication and the size of the BHIM 
+UPI logo unit must be same as the size of the brand 
+logo unit, matched by height only.
+The logo unit must not be used when BHIM UPI is 
+mentioned as a part of a sentence. It will be 
+represented as BHIM UPI in uppercase text format.
+Merchant must display their respective UPI ID 
+below the QR code. And should mention the word 
+All UPI QR codes that are accepting UPI payments are deployed as per the 
+UPI brand guidelines to ensure customer is clearly able to identify the RBI 
+authorised payment system.
+All QR code designs with immediate effect must be approved by NPCI before 
+implementation 
+• Send mail to [EMAIL_2] and [EMAIL_3]
+• TAT for approval would be 3 working days
+* Incase the height & width of the QR code increases the relative ratio needs to be maintained for Logos & fonts
+The main partner logo and BHIM \ UPI logo needs to be of the same size.
+'UPI ID' before the UPI ID as represented.
+UPI ID: merchant@username
+49
+X
+inch
+4%
+4%
+40%
+100%
+example
+Details
+Minimum Relative Ratio to Page* A5 Page (420 px X 596 px)
+Main Partner Logo
+25 px
+4%
+25
+BHIM | UPI Logo
+25 px
+4%
+25
+QR Code
+240 px
+40%
+240
+Interoperable Partner logos
+25 px
+4%
+25
+Font Size for Text of UPI ID
+12 pt
+12 pt
+Font Size of Scan & Pay
+21 pt
+21 pt
+
+Sound Box
+UPI ID: merchant@username
+Scan & Pay with Any UPI App
+Soundbox - Static QR
+Soundbox - Dynamic QR
+X
+inch
+QR Code
+QR Code
+Scan & Pay with Any UPI App
+X
+inch
+LOGO
+UPI ID: merchant@username
+Details
+Relative Ratio 
+to Page*
+Main Partner Logo
+10%
+BHIM | UPI Logo
+10%
+QR Code
+60%
+4%
+4%
+Font Size for Text of UPI ID
+Font Size of “Scan & Pay with 
+any UPI App”
+A Bank/Partner/Merchant must use BHIM UPI logo in all of its communication 
+and the size of the BHIM UPI logo unit must be same as the size of the brand 
+logo unit, matched by height only.
+Merchant must display their respective UPI ID below the QR code. And 
+should mention the word 'UPI ID' before the UPI ID as represented.
+All UPI QR sound boxes that are accepting UPI payments are deployed 
+as per the UPI brand guidelines to ensure customer is clearly able to 
+identify the RBI authorised payment system.
+All QR sound box designs with immediate effect must be approved by 
+NPCI before implementation. 
+• Send mail to [EMAIL_2] 
+and [EMAIL_3]
+• TAT for approval would be 3 working days
+• The ratios mentioned in the above table is applicable for sound box (Static & Dynamic QR)
+• The partner UPI app logos are not binding to sound box (Static & Dynamic QR)
+• The placement of the text help 'Scan & Pay with any UPI App' can change on Dynamic 
+ QR sound box basis positioning of the digital screen or space availability 
+• The BHIM UPI logo visibility should not get diluted due to background colour/image. 
+100%
+10%
+X
+inch
+LOGO
+10%
+10%
+X
+inch 10%
+100%
+60%
+60%
+50
+
+Consumer Journey -
+UPI Onboarding Process
+51
+
+Play Store / App Store
+About this app section should have 
+"UPI Payments' termed. 
+10:10
+APP LOGO
+The UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+Partner App:
+Pay bill, Recharge.
+Install
+About this app
+UPI Payments, Bank to Bank Transfer, 
+Merchant Payment, Account to Account 
+Transfer, Bill Payment, QR Scanning - 
+Powered by UPI
+Rating and review
+Reviews
+Size
+Rated
+Download
+Finance
+52
+
+Play Store / App Store
+UPI ID screen and UPI PIN screen should be shown in the 
+preview screens. Powered by UPI logo and the text should 
+be used in all the preview screen that will be shown.
+The UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+UPI PIN Screen Preview
+53
+Install
+Reviews
+Size
+Rated
+Download
+10:10
+UPI ID: user@upihandle
+PARTNER
+APP LOGO
+POWERED BY
+Amount:
+XXXXX
+Bank accounts:
+XXXXX
+Default account
+10:10
+APP LOGO
+Partner App:
+Pay bill, Recharge.
+Install
+About this app
+UPI Payments, Bank to Bank Transfer, 
+Merchant Payment, Account to Account 
+Transfer, Bill Payment, QR Scanning - 
+Powered by UPI
+Rating and review
+Reviews
+Size
+Rated
+Download
+Finance
+Bank Name 
+A/c number
+Details
+To:
+Sending: 
+SURESSH KUMERR
+`1:00
+You are SENDING `1.00 from your 
+account to 
+SURESSH KUMERR
+ENTER 6 - DIGIT UPI PIN
+1
+2
+3
+4
+5
+6
+7
+8
+0
+Submit
+9
+POWERED BY
+10:10
+10:10
+UPI ID: user@123
+PARTNER
+APP LOGO
+POWERED BY
+Amount:
+XXXXX
+Bank accounts:
+XXXXX
+Default account
+Bank Name 
+A/c number
+Details
+To:
+Sending: 
+SURESSH KUMERR
+`1:00
+You are SENDING `1.00 from your 
+account to 
+SURESSH KUMERR
+ENTER 6 - DIGIT UPI PIN
+1
+2
+3
+4
+5
+6
+7
+8
+0
+Submit
+9
+POWERED BY
+10:10
+
+Play Store / App Store
+Long description should talk about BHIM UPI, UPI ID 
+and UPI PIN along with other content which partner 
+app like to put.
+The UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+10:10
+10:10
+About the App:
+One of the leading 
+mobile-to-mobile payment app. 
+Make UPI payments, transfer 
+money from your bank account.
+Using this app you can do a lot of 
+transaction at ease. You can use 
+BHIM UPI payments mode, 
+recharge your mobile / DTH, pay 
+your bills and make instant 
+payment at retail stores. All you 
+need to do is link your bank 
+account on this app with your 
+registered mobile number and start 
+the experience.
+UPI ID is a unique ID that is used 
+to make UPI payments in place of 
+bank account details.
+Transfer money using BHIM UPI:
+You can send money, receive 
+money from your contacts are from 
+any one by sharing you UPI ID. 
+You can transfer money instantly to 
+any mobile number via BHIM UPI 
+using UPI ID. You can check you 
+account balance and add multiple 
+bank accounts like ABC Bank, XZY 
+Bank, 123 Bank.
+UPI PIN:
+UPI PIN is similar to your Debit 
+Card PIN number, a 4 or 6 digit 
+number which needs to be set by 
+you while creating your UPI ID. For 
+all your UPI transaction UPI PIN is 
+necessary. Please don’t share your 
+PIN. 
+54
+
+During the consumer journey, UPI logo needs to be 
+displayed at the following: 
+UPI App – Onboarding process
+10:10
+The UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+Bank 1
+Bank 2
+Bank 3
+Bank 4
+10:10
+Last 6 digits of your debit card
+Valid upto
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+POWERED BY
+50 pixels
+POWERED BY
+Select Bank
+10:10
+Select Account
+Account 1
+Account 2
+Bank Account
+Bank Account Number
+BANK
+LOGO
+POWERED BY
+PSP/ APP
+LOGO
+55
+Powered by UPI Logo must be used at all places 
+where UPI API’s are being called.
+
+UPI App – Onboarding process
+The UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+10:10
+10:10
+Enter OTP
+Enter New UPI PIN
+Confirm New UPI PIN
+Powered by UPI logo should be displayed in the onboarding 
+process when you start linking your bank account.
+BANK
+LOGO
+50 pixels
+POWERED BY
+BANK
+LOGO
+POWERED BY
+56
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+Powered by UPI Logo must be used at all places 
+where UPI API’s are being called.
+
+User warning screen
+Once the user has created his UPI ID, the partner app 
+should display the Do’s and Don’ts message as a pop-up 
+screen before exploring the features of the app.
+The UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+50 pixels
+10:10
+IMPORTANT SAFETY CHECK POINTS
+Enter UPI PIN only on UPI PIN page
+Only sending money requires UPI PIN 
+Avoid sharing financial information on 
+social media. Contact the service 
+provider through correct channels.
+Don't share OTP with anyone
+Start your Partner app <logo> experience.
+•
+•
+•
+•
+POWERED BY
+57
+
+On successful creation of UPI ID,
+it is mandatory to play 3 sec UPI Sonic MOGO. 
+This can be downloaded from 
+https://www.npci.org.in/brand-centre
+UPI ID creation page
+The UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+UPI ID created successfully
+10:10
+UPI ID: user@upihandle
+Account added successfully
+Accounts no.:
+XXXXX
+Bank Name: XYZ BANK
+Branch: MUMBAI
+IFSC code: 123456
+Type: Saving
+58
+
+UPI Home Page
+Users' home page should display his/her UPI ID below 
+the partner app logo. In case the logo is not present 
+the UPI ID should be highlighted on home page.
+And the term 'UPI ID' should be used before user's 
+UPI ID as represented below.
+The UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+10:10
+UPI ID: user@upihandle
+Send
+Money
+Receive
+Money
+Other features
+APP LOGO
+UPI ID: user@upihandle
+59
+7 pixels
+7 pixels
+
+Transaction Initiation Page
+The text that appears as watermark in the text box 
+should display UPI ID along with name or number or 
+business. Transfer money section should mention 
+‘Transfer money using BHIM UPI’ as all the transaction 
+are being done using UPI. And ‘UPI mode of payment 
+should come as the first option.
+The UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+10:10
+Transfer money using BHIM UPI
+Bank
+Transfer
+Phone
+number
+UPI ID
+Contact 1
+Contact 2
+Contact 3
+Search for UPI ID, people or Businesses
+60
+
+Powered by UPI
+Transaction page
+Powered by UPI logo should come throughout the transaction 
+screens of all payment modes. Whichever mode user initiates 
+the UPI payment, UPI ID should be present.
+The UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+10:10
+ABC Sharma
+Mobile No.: xxxxx xxxxx
+UPI ID: abc@upihandle
+Phone number
+POWERED BY
+10:10
+Bank Transfer
+Beneficiary Account no.
+XXXX XXXX XXXX
+Re-Enter 
+Beneficiary Account no.
+XXXX XXXX XXXX
+IFSC code:
+XXXX XXXX XXXX
+Bank Transfer
+POWERED BY
+10:10
+UPI ID
+Enter UPI ID
+abc@upi
+UPI ID
+POWERED BY
+Pay
+Request
+Type message
+APP LOGO
+UPI ID: user@upihandle
+APP LOGO
+UPI ID: user@upihandle
+APP LOGO
+UPI ID: user@upihandle
+61
+
+Check Balance
+On Check Balance, ‘Powered by UPI’ unit should be displayed 
+at the bottom with the size of 50 pixels in height. 
+The UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+Check Balance Screen
+10:10
+POWERED BY
+Bank account – Check Balance
+Account no:
+xxxxxx
+Check Balance
+50 pixels
+APP LOGO
+UPI ID: user@upihandle
+62
+Powered by UPI Logo must be used at all places 
+where UPI API’s are being called.
+
+Contact Conversation page
+Whichever mode user intiates the UPI payment, 
+UPI ID should be present in the conversation box. 
+The UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+10:10
+ABC Sharma abc@upihandle
+Rs:
+XXXX
+Received. 15th Aug
+Pay
+Request
+Type message
+50 pixels
+POWERED BY
+63
+
+Transaction history page
+In the transaction history page, all UPI transaction should have 
+‘Powered by UPI’ logo on top right side as shown below, the 
+size of the same should be not less than 20 pixels in height. 
+Transaction history page should have a provision made for 
+bifurcation of transaction into 3 categories – All Transactions, 
+UPI Transactions and Card Transactions
+Partner app should display beneficiary’s UPI ID on their 
+respective transaction. Only UPI apps should have powered by 
+UPI logo on the top RHS of the screen
+The UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+10:10
+POWERED BY
+Home
+Profile
+Transaction
+APP LOGO
+UPI ID: user@upihandle
+50 pixels
+10:10
+Transactions
+POWERED BY
+20 pixels
+POWERED BY
+20 pixels
+POWERED BY
+Home
+Profile
+Transaction
+Sent to
+ABC Merchant
+abc@upihandle 
+Rs. XXX
+Received from
+XYZ Sharma
+xyz@upihandle 
+Rs. XXX
+Payment done by Card
+PQR Verma
+XXX XXX XXX 
+Rs. XXX
+APP LOGO
+UPI ID: user@upihandle
+All Transactions
+UPI Transactions
+Card Transactions
+Transactions
+64
+Powered by UPI Logo must be used at all places 
+where UPI API’s are being called.
+
+Payment successful screen
+On the payment successful page, UPI ID to which the 
+payment was done should be mentioned. And, 1 sec UPI 
+Sonic should be played.
+The UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+10:10
+POWERED BY
+Payment Successful
+Payment made to
+beneficiary@upihandle
+50 pixels
+7 pixels
+65
+
+COMMUNICATION GUIDELINES:
+BANKS | PARTNERS | MERCHANTS (BHIM UPI)
+66
+
+A Bank/Partner/Merchant must use BHIM UPI logo in all of its 
+communication and the size of the BHIM UPI logo unit must be 
+same as the size of the brand logo unit, matched by height only.
+The logo unit must not be used when BHIM UPI is 
+mentioned as a part of a sentence. It wil be represented 
+as BHIM UPI in uppercase text format.
+67
+
+A Bank/Partner/Merchant must use BHIM UPI logo in all of its 
+communication and the size of the BHIM UPI logo unit must be 
+same as the size of the brand logo unit, matched by height only.
+The logo unit must not be used when BHIM UPI is 
+mentioned as a part of a sentence. It wil be represented 
+as BHIM UPI in uppercase text format.
+68
+
+A Bank/Partner/Merchant must use BHIM UPI logo in all of its 
+communication and the size of the BHIM UPI logo unit must be 
+same as the size of the brand logo unit, matched by height only.
+The logo unit must not be used when BHIM UPI is 
+mentioned as a part of a sentence. It wil be represented 
+as BHIM UPI in uppercase text format.
+69
+
+A Bank/Partner/Merchant must use BHIM UPI logo in all of its 
+communication and the size of the BHIM UPI logo unit must be 
+same as the size of the brand logo unit, matched by height only.
+The logo unit must not be used when BHIM UPI is 
+mentioned as a part of a sentence. It wil be represented 
+as BHIM UPI in uppercase text format.
+70
+
+A Bank/Partner/Merchant must use BHIM UPI logo in all of its 
+communication and the size of the BHIM UPI logo unit must be 
+same as the size of the brand logo unit, matched by height only.
+The logo unit must not be used when BHIM UPI is 
+mentioned as a part of a sentence. It wil be represented 
+as BHIM UPI in uppercase text format.
+71
+
+The logo unit must not be used when BHIM UPI is mentioned as a part of a 
+sentence. It wil be represented as BHIM UPI in uppercase text format.
+The BHIM UPI logo unit must be present in all Social Media Communication 
+pertaining to BHIM UPI as a service. While the size of the BHIM UPI logo unit has to 
+be same as the size of the Merchant/Partner/Bank logo unit (matched by height only), 
+the same cannot be less than 20% of the layout in width. 
+72
+
+TV Commercial / AV property:
+'Powered by UPI' logo should appear on all the screens where 
+TVC shows messaging related to UPI Payments like:
+1. Bank to Bank Transfer
+2. Account to Account Transfer
+3. Payment to Merchant
+4. Peer to peer
+5. QR code scanning
+6. Bill pay/Recharge 
+It should be centre aligned at the bottom and size should be 
+atleast 15 percent of the width size of the entire screen. 
+The UPI and Fast-Forward mnemonics are the copyrighted and trademarked properties of NPCI.
+No part of the mnemonics or artwork may be reproduced by any means or in any form whatsoever without written permission.
+POWERED BY
+PARTNER
+APP LOGO
+10:10
+POWERED BY
+Bank to Bank Transfer
+Amount:
+XXXX
+POWERED BY
+PARTNER
+APP LOGO
+Bill pay
+Peer to Peer
+Payment to 
+merchant
+Recharge
+QR Code
+Scanning
+73
+
+Guidelines for all other UPI features & Services are available as per the below given links and can be 
+accessed via the NPCI website (www.npci.org.in). 
+Guidelines for these specific features like AutoPay, Lite, LiteX, Hello! UPI etc. needs to be adhered in 
+conjunction with this master UPI brand guideline.
+Guidelines for Other UPI Features and Services
+https://www.npci.org.in/PDF/npci/brand-center/UPI-LITE-Brand-Guidelines.pdf
+https://www.npci.org.in/PDF/npci/brand-center/UPI-LITE-X-Brand-Guidelines.pdf
+https://www.npci.org.in/PDF/npci/brand-center/Hello-UPI-Brand-Guidelines.pdf
+https://www.npci.org.in/PDF/npci/brand-center/UPI-Help-Brand-Guidelines.pdf
+https://www.npci.org.in/PDF/npci/brand-center/UPI-ATM-Brand-Guidelines.pdf
+https://www.npci.org.in/PDF/npci/brand-center/UPI-AutoPay-Brand-Guidelines.pdf
+https://www.npci.org.in/PDF/npci/brand-center/UPI-ONE-WORLD-Brand-Guidelines.pdf
+www.npci.org.in
+Scan QR to 
+Read & Download 
+brand guidelines 
+74
+
+COMMUNICATION GUIDELINES:
+BANKS | PARTNERS | MERCHANTS (NIPL)
+75
+This guidelines is towards usage of BHIM UPI logo for marketing communication for NPCI International (NIPL)
+For the correct usage of BHIM UPI logo refer page 3 onwards
+The required logos or logo unit can be downloaded from the Knowledge Centre of the NPCI website.
+Direct Link: https://www.npci.org.in/npci-in-news/knowledge-centre
+
+NP: Network Partner (NP) is the domestic network of the destination country that enable merchant payments via BHIM UPI for Indians at the destination countries.
+Merchant Acquirers (MA): Merchant acquirers are entities that enroll/onboard merchants for NP's services.
+TPAPs: Third Party App Providers in India offer UPI-powered services to Indians with local bank accounts.
+Event Backdrop - 01 
+100%
+10%
+X
+inch
+10%
+X
+inch
+NP
+TPAP
+10%
+X
+inch
+76
+
+NP: Network Partner (NP) is the domestic network of the destination country that enable merchant payments via BHIM UPI for Indians at the destination countries.
+Merchant Acquirers (MA): Merchant acquirers are entities that enroll/onboard merchants for NP's services.
+TPAPs: Third Party App Providers in India offer UPI-powered services to Indians with local bank accounts.
+Event Backdrop - 02 
+100%
+10%
+X
+inch
+10%
+X
+inch
+10%
+X
+inch
+MA
+TPAP
+NP
+77
+
+Event Backdrop - 03 
+100%
+10%
+X
+inch
+10%
+X
+inch
+10%
+X
+inch
+NP
+TPAP
+NP: Network Partner (NP) is the domestic network of the destination country that enable merchant payments via BHIM UPI for Indians at the destination countries.
+Merchant Acquirers (MA): Merchant acquirers are entities that enroll/onboard merchants for NP's services.
+TPAPs: Third Party App Providers in India offer UPI-powered services to Indians with local bank accounts.
+78
+
+NP: Network Partner (NP) is the domestic network of the destination country that enable merchant payments via BHIM UPI for Indians at the destination countries.
+Merchant Acquirers (MA): Merchant acquirers are entities that enroll/onboard merchants for NP's services.
+TPAPs: Third Party App Providers in India offer UPI-powered services to Indians with local bank accounts.
+Event Backdrop - 04 
+100%
+10%
+X
+inch
+10%
+X
+inch
+MA
+TPAP
+NP
+10%
+X
+inch
+79
+
+A Bank/Partner/Merchant must use BHIM UPI logo in all of its 
+communication and the size of the BHIM UPI logo unit must be 
+same as the size of the brand logo unit, matched by height only.
+The logo unit must not be used when BHIM UPI is 
+mentioned as a part of a sentence. It wil be represented 
+as BHIM UPI in uppercase text format.
+TPAP
+MA
+NP
+X
+inch
+10%
+X
+inch
+10%
+X
+inch
+10%
+X
+inch
+10%
+X
+inch
+10%
+inch
+10%
+100%
+Print Ad - Destination Country
+NP
+TPAP
+MA
+X
+80
+
+A Bank/Partner/Merchant must use BHIM UPI logo in all of its 
+communication and the size of the BHIM UPI logo unit must be 
+same as the size of the brand logo unit, matched by height only.
+The logo unit must not be used when BHIM UPI is 
+mentioned as a part of a sentence. It wil be represented 
+as BHIM UPI in uppercase text format.
+TPAP
+NP
+X
+inch
+10%
+100%
+X
+inch
+10%
+TPAP
+NP
+Print Ad - 01 
+80
+
+A Bank/Partner/Merchant must use BHIM UPI logo in all of its 
+communication and the size of the BHIM UPI logo unit must be 
+same as the size of the brand logo unit, matched by height only.
+The logo unit must not be used when BHIM UPI is 
+mentioned as a part of a sentence. It wil be represented 
+as BHIM UPI in uppercase text format.
+TPAP
+MA
+NP
+X
+inch
+10%
+100%
+X
+inch
+10%
+TPAP
+MA
+NP
+Print Ad - 02 
+81
+
+The logo unit must not be used when BHIM UPI is mentioned as a part of a 
+sentence. It wil be represented as BHIM UPI in uppercase text format.
+The BHIM UPI logo unit must be present in all Social Media Communication 
+pertaining to BHIM UPI as a service. While the size of the BHIM UPI logo unit has to 
+be same as the size of the Merchant/Partner/Bank logo unit (matched by height only), 
+the same cannot be less than 20% of the layout in width. 
+NP
+MA
+X
+inch
+4%
+X
+inch
+4%
+
+TPAP
+NP
+X
+inch
+4%
+X
+inch
+4%
+TPAP
+MA
+NP
+X
+inch
+4%
+X
+inch
+4%
+TPAP
+MA
+NP
+X
+inch
+4%
+X
+inch
+4%
+TPAP
+MA
+82
+
+A Bank/Partner/Merchant must use BHIM UPI logo in all of its 
+communication and the size of the BHIM UPI logo unit must be 
+same as the size of the brand logo unit, matched by height only.
+The logo unit must not be used when BHIM UPI is 
+mentioned as a part of a sentence. It wil be represented 
+as BHIM UPI in uppercase text format.
+TPAP
+TPAP-1
+TPAP-2
+TPAP-3
+TPAP-4
+TPAP-5
+TPAP-6
+X
+NP
+LOGO
+Enabled By
+NP
+Enabled By
+Acquired By
+LOGO
+Acquired By
+100%
+100%
+X
+inch
+4%
+X
+inch
+4%
+X
+inch
+4%
+inch
+4%
+X
+inch
+2%
+X
+inch
+4%
+X
+inch
+4%
+83
+
+Thank you

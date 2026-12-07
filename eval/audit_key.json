@@ -1,0 +1,50 @@
+{
+  "AUD-0001": {
+    "config": "verify_only",
+    "benchmark_id": "CUAD-001",
+    "dataset": "cuad",
+    "final_status": "verified"
+  },
+  "AUD-0002": {
+    "config": "verify_only",
+    "benchmark_id": "CUAD-002",
+    "dataset": "cuad",
+    "final_status": "unverified"
+  },
+  "AUD-0003": {
+    "config": "full_same_model",
+    "benchmark_id": "CUAD-002",
+    "dataset": "cuad",
+    "final_status": "unverified"
+  },
+  "AUD-0004": {
+    "config": "plain",
+    "benchmark_id": "CUAD-001",
+    "dataset": "cuad",
+    "final_status": "unverified"
+  },
+  "AUD-0005": {
+    "config": "full_cross_model",
+    "benchmark_id": "CUAD-002",
+    "dataset": "cuad",
+    "final_status": "unverified"
+  },
+  "AUD-0006": {
+    "config": "plain",
+    "benchmark_id": "CUAD-002",
+    "dataset": "cuad",
+    "final_status": "unverified"
+  },
+  "AUD-0007": {
+    "config": "full_cross_model",
+    "benchmark_id": "CUAD-001",
+    "dataset": "cuad",
+    "final_status": "unverified"
+  },
+  "AUD-0008": {
+    "config": "full_same_model",
+    "benchmark_id": "CUAD-001",
+    "dataset": "cuad",
+    "final_status": "unverified"
+  }
+}

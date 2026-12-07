@@ -1,0 +1,20 @@
+{
+  "name": "legal-doc-simplifier",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hallucination-Guarded Legal Document Simplifier monorepo",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev:client": "npm --workspace=client run dev",
+    "dev:server": "npm --workspace=server run dev",
+    "dev:nlp": "cd nlp-service && .venv/bin/uvicorn app.main:app --reload --port 8000",
+    "build": "npm --workspace=client run build && npm --workspace=server run build",
+    "test:server": "npm --workspace=server test",
+    "test:nlp": "cd nlp-service && .venv/bin/pytest",
+    "eval": "cd eval && ../nlp-service/.venv/bin/python run_eval.py"
+  }
+}
+

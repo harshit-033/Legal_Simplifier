@@ -1,0 +1,1228 @@
+SOURCE_CATEGORY: insurance_policy
+SOURCE_URL: https://www.policybazaar.com/legal-and-admin-policies/
+---
+
+Legal And Admin Policies 
+
+Home 
+Legal And Admin Policies 
+Legal And Admin Policies 
+Privacy Policy Intellectual Property Policy Terms Of Use Disclaimer ISNP Security Fraud Detection Policy Terms of Business Agreement for Reinsurance Purchase Order Terms and Conditions Cookie Policy Privacy Policy Intellectual Property Policy Terms Of Use Disclaimer ISNP Security Fraud Detection Policy Terms of Business Agreement for Reinsurance Purchase Order Terms and Conditions Cookie Policy English हिंदी 
+Hindi 
+
+অসমীয়া 
+Assamese 
+
+বাংলা 
+Bengali 
+
+ब'र 
+Bodo 
+
+डोगरी 
+Dogri 
+
+ગુજરાતી 
+Gujarati 
+
+ಕನ್ನಡ 
+Kannada 
+
+کشمیری 
+Kashmiri 
+
+कोंकणी 
+Konkani 
+
+मैथिली 
+Maithili 
+
+മലയാളം 
+Malayalam 
+
+Manipuri 
+
+मराठी 
+Marathi 
+
+नेपाली 
+Nepali 
+
+ଓଡିଆ 
+Oriya 
+
+ਪੰਜਾਬੀ 
+Punjabi 
+
+संस्कृत 
+Sanskrit 
+
+Santali 
+
+سنڌي 
+Sindhi 
+
+தமிழ் 
+Tamil 
+
+తెలుగు 
+Telugu 
+
+اردو 
+Urdu 
+
+Disclaimer: In the event of any discrepancy or conflict in the translated version, the English version will prevail over the translation. 
+We appreciate your visit to the website and/or mobile application (collectively “Platform”) of Policybazaar Insurance Brokers Pvt. Ltd. (“herein referred to as Policybazaar”) and your interest in our products and services. At Policybazaar, safeguarding your personal data and ensuring your trust are of paramount importance to us. We want you to feel confident and secure while engaging with our Platform. 
+This Privacy Notice explains how we collect, use, process, transfer, and protect your personal information during and after your interactions with the Platform. It also outlines the purposes for which we process your data, how it may be shared, and the rights available to you in relation to your personal information. We encourage you to read this notice carefully to understand how we handle your data and our commitment to protecting your privacy. 
+Please note that this Privacy Notice applies solely to information collected through your use of the Platform. There might be other sites linked to Policybazaar. Personal information that you provide to those sites is not our property. These affiliated sites may have different privacy practices, and we encourage you to read their privacy policies of these websites when you visit them. 
+The terms outlined in this Privacy Notice are intended to complement, and not replace, any other agreements or privacy statements you may have entered with Policybazaar, including client-specific notices, and remain subject to applicable laws and regulatory requirements. 
+We may update this Privacy Notice periodically to reflect changes in legal requirements, our business practices, or the services we provide. We encourage you to revisit this page regularly to stay informed about how we continue to protect your personal data. 
+Information we collect: The personal information we collect may vary based on the nature and context of your interactions with us, and may include: 
+Sr. No. Category of Personal Information Types of Information Collected 
+1 Personal Identifiers Name 
+Date of Birth 
+Gender 
+Aadhaar Number (masked) 
+PAN Number 
+Passport Number 
+Driving License 
+Nominee/Beneficiary Data 
+2 Contact Information Phone Number 
+Email Address 
+Permanent Address 
+Current Residential Address 
+Emergency Contact Details 
+3 Demographic Identifiers Age 
+Marital Status 
+Nationality 
+Dependents’ Information 
+4 Employment Information Occupation 
+Employer Name 
+Job Title 
+Employment Status 
+Income Range 
+5 Education Educational Qualifications 
+Certifications (if relevant to insurance needs) 
+6 Financial Information Bank Account Details (for premium payments) 
+Income Proof 
+Investment Details 
+Tax Information 
+7 Health Information Medical History 
+Pre-existing Conditions 
+Health Check-up Reports (for health/travel insurance) 
+8 Multimedia Data Photographs 
+Video Recordings 
+Voice Recordings 
+Signature Images 
+9 Digital Interaction Data IP Address 
+Browsing History 
+Cookies 
+Device Information 
+Clickstream Data 
+We use this information to provide services to you. If you don’t give us the correct information or ask us to delete it, we might not be able to provide you with the service you requested from us. 
+Cookies Cookies are typically placed on your device whenever you visit us online. This allows the Platform to remember your device and serves several purposes. 
+A notification banner may appear on Platform, allowing you to manage your consent to collect cookies. Below is a summary of the categories of cookies used and how your consent may impact your experience: Strictly Necessary Cookies: Essential for Platform functionality. These cannot be disabled as they ensure secure and reliable access to the Platform. 
+Optional Cookies: Optional cookies help us improve your experience by understanding how you use our website and by remembering your preferences. They may also help us assess the overall performance of our content and services. 
+For more information about managing cookies, refer to your browser’s help file or reach out to us at [EMAIL_1] or you can refer to our Cookie Notice. 
+
+How we collect personal data: We collect your personal data only where it is necessary for purposes such as insurance solicitation, policy servicing, regulatory compliance, or as otherwise required during our engagement with you. This may include information obtained through the following means: 
+Direct Interactions: Information you share with us directly, such as when completing applications, forms, claims, surveys, or when communicating with our representatives. 
+Third-Party Sources: Data received from insurance partners or their authorized service providers. 
+
+How we use your personal information: When you register or submit personal information to Policybazaar, we use this information only for the purposes outlined in this Privacy Notice or as explicitly stated during data collection. This includes: 
+Respond to queries or requests submitted by you. 
+Process orders or applications submitted by you. 
+Administer or otherwise carry out our obligations in relation to any agreement with our authorized business partners in connection with our business operations and functions for the purpose of insurance solicitation, providing pre/post sale services, claims servicing, and providing you any other services as permissible under applicable laws or any other insurance-related purposes. 
+Anticipate and resolve problems with any services supplied to you. 
+Offer group insurance cover and wellness corner offerings/health and wellness-related information to your employer organization. 
+To send you information about promotions or offers from Insurance Companies to the extent permissible under applicable laws. We might also tell you about new features or products. 
+To make our Platform and the services offered better. We may combine information we get from you with information about you we get from our business partners or third parties as permissible under applicable laws. 
+To send you notices, communications, offer alerts relevant to your use of the Services offered on this Platform. 
+Third parties and outsourced entities for the reasons consistent with the purposes for which the information was collected and/or other purposes as per applicable law. 
+Where we need to comply with a legal obligation as per the applicable legal and regulatory framework. 
+As otherwise provided in this Privacy Notice. 
+Some features of this Platform or our Services will require you to furnish your personally identifiable information as provided by you under your account section on our Platform. 
+
+Legal Grounds for Processing Personal Information: Policybazaar processes your personal information only where we have a lawful basis to do so, in accordance with applicable laws and regulations. The primary grounds on which we rely include: 
+Performance of services: Processing is necessary to enter into or fulfil our service obligations with you such as, to help you compare insurance products, obtain quotations, submit proposals to insurers, assist you with policy servicing, and support you in coordinating claims with the respective insurance company and their authorized service providers. 
+Compliance with Legal Obligations: We may use personal information collected for insurance solicitation to comply with applicable legal and regulatory requirements. 
+Legitimate Uses: We may process your personal data where it is necessary for the legitimate uses like managing policy renewals, performance of services, and ensuring customer support. These uses do not, at any time override your rights as a data principal. 
+Consent: We require your explicit consent to send you promotional communications. You may manage your consent and update your communication preferences at any time by visiting https://myaccount.policybazaar.com or by contacting us at [EMAIL_1]. 
+We are committed to processing your personal data lawfully, fairly, and transparently, and will only use it for the purposes outlined in this Privacy Notice or as otherwise permitted under applicable law. 
+
+Who do we share your data with? We ensure that your personal data is processed in a manner that is compatible with the purposes specified above. We only share your personal data when it’s necessary to help serve you better, comply with the law. 
+Your personal information may be shared with: 
+Insurance Companies: To help you compare, purchase, or manage insurance products and services you’re interested in. 
+Trusted Service Partners: Companies that support us in delivering our services, such as: Managing documents and records as required by regulations 
+Storing data securely in cloud systems 
+To provide you logistic support 
+Third-party service providers providing services to us. (Note: broking services and other core services are not outsourced). 
+
+Service Providers of an insurance company for the following purposes: Helping with medical checks if required for certain policies 
+Assisting with claims investigations in coordination with insurers or third-party administrators, or surveyors 
+Partnered agencies offering value-added services like Wellness 
+
+Regulatory Authorities or Legal Requirements: We may disclose your information if required by law, government authorities, courts, or regulators—for example, to comply with legal processes, prevent fraud, or protect our legal rights. 
+Change in ownership: If Policybazaar is ever merged with or acquired by another company, your information may be transferred as part of that transaction. If this happens, we’ll ensure your data continues to be protected under this Privacy Notice or a similar standard. 
+We will always ensure that any third parties we work with handle your personal data safely, respect your privacy, and only use the information for the specific purposes we’ve explained. Wherever your consent is required by law for sharing your data, we will seek it explicitly, and you have the right to withdraw it at any time. 
+
+Your Rights: Where permitted by applicable law or regulation, you have the right to: 
+Access Information About Personal Data: You can request a summary of your personal data we process, details of our processing activities, and information about any third parties with whom your data is shared. 
+Correction and Erasure of Personal Data: You may ask us to correct, complete, update, or erase your personal data if it’s inaccurate, incomplete, outdated, or no longer needed, subject to legal retention requirements. 
+Grievance Redressal: You have access to our grievance redressal process to address concerns about your personal data or your rights, with the option to escalate unresolved issues to the Data Protection Board. 
+Nominate: You can nominate someone to exercise your data rights on your behalf in case of your death or incapacity, as per the prescribed process. 
+To exercise these rights, contact us at [EMAIL_1]. 
+
+Where your information is processed: Your personal information is collected, processed, and stored securely within India. All our systems, including cloud infrastructure and trusted service providers, are hosted in India and operate in compliance with applicable data protection and regulatory requirements. 
+We take appropriate technical and organizational measures to ensure your data always remains protected. 
+
+Security We employ reasonable technical and organizational security measures at all times to protect the information we collect from you. We use multiple electronic, procedural, and physical security measures to protect against unauthorized or unlawful use or alteration of information, and against any accidental loss, destruction, or damage to information. However, no method of transmission over the Internet, or method of electronic storage, is 100% secure. Therefore, we cannot guarantee its absolute security. Further, you are responsible for maintaining the confidentiality and security of your login ID and password, and may not provide these credentials to any third party. 
+
+ISO 27001 ISO 27001 ISO/IEC 27001:2022 is the international standard for management of information security and provides a systematic approach to keep sensitive company information secure. Getting the ISO 27001:2022 certificate is a reassurance for our customers that Policybazaar.com complies with the industry-accepted standards regarding information security. Policybazaar is an ISO/IEC 27001:2022 certified company. We have implemented the ISO/IEC 27001: 2022 standard for all processes supporting the development and delivery of services by Policybazaar.com. Policybazaar.com understands that the confidentiality, integrity, and availability of your information are vital to our business operations and our own success. 
+
+How long is personal data retained for: We will not retain your personal data for longer than is necessary, and we will hold it only for the purposes for which it was obtained and in accordance with the applicable laws. Our retention periods are based on business needs and statutory requirements. 
+
+Breach Notification: In the event of a data breach that compromises the confidentiality or integrity of your personal data, we will notify you and the Data Protection Board as required by the Digital Personal Data Protection Act 2023. This notification will be provided within 72 hours’ time of becoming aware of the breach, outlining: 
+The nature of the breach. 
+The likely consequences of the breach. 
+The measures we have taken to address the breach. 
+The steps you can take to mitigate potential risks. 
+
+Children's Data: We do not process personal data of children (under the age of 18) unless we have obtained explicit parental/guardian consent as a part of policy member/insured details. 
+
+Grievance Redressal: We are committed to protecting your personal data and addressing your privacy concerns in full compliance with applicable data protection and cybersecurity laws. In case you have any grievances with respect to, in accordance with applicable law, the name and contact details of the Grievance Officer: [PERSON_SCRUBBED]: 
+
+Data Grievance Officer [PERSON_1] Insurance Brokers Private Limited 
+Registered Office - Plot No.119, Sector - 44, Gurugram - 122001, Haryana 
+Tel - 0124 – 4562988, Email: [EMAIL_1] 
+To submit your complaint, include your name, contact details, and a clear description of your concern (with any relevant documents). Submissions are accepted via email, phone, or our online portal. 
+
+Escalation: If unsatisfied, you may escalate to the Data Protection Board of India (DPBI). 
+We are dedicated to resolving your concerns promptly, fairly, and in full compliance with applicable data protection laws. 
+In case your grievance is in relation to Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021, we shall acknowledge your complaint within twenty-four hours and dispose off such the complaint within a period of seven days from the date of its receipt. Disposal of complaint shall include all actions as considered necessary by Policybazaar. 
+
+Notification of Changes to the Privacy Notice Policybazaar reserves the right to revise this Privacy Notice from time to time as per organization's needs or to abide by new regulations, by posting notice of the amendment as appropriate. To the extent permitted by applicable law, such changes will be applicable from the time they are posted. 
+
+Modified on: 28-04-2026 
+INTELLECTUAL PROPERTY RIGHT POLICY AND MANAGEMENT (IP POLICY)- 2015 
+PB Fintech Limited (the "Company") has an efficient Intellectual Property Policy and Intellectual Property Management guidelines (Collectively referred to as "IP Policy", hereinafter) in place basically to maintain absolute clarity on IPR related issues such as ownership, rights and obligation of employees and Company, rights and obligation of customers and Company, disclosure of work/ invention, non-disclosure of confidential information, liabilities in case of misappropriation of IP or resolution of IP related disputes strategically. 
+Intellectual property (IP) is one of our most valuable assets. We rely on various types of intellectual property (such as trademarks, patents, copyrights, trade secrets, domain names, design rights) for our success in the market. IP helps us stay competitive, allows us to fund future successes, and supports each of our jobs at the Company. The Company has a consistent policy of identification of Company's intangible assets, prioritizing them according to Company's business plans, registering, exploiting and safeguarding them in order to benefit fully from IP in terms of revenue, reputation and market share. The Company's IP Policy also envisages protection and management of its own IP well, internally and with it's business partners. We also want to respect the IP of others as we develop our products and services, run our business, and work with business partners. 
+For clarifications, the term Company wherever used under this IP policy, shall include its Subsidiaries and Affiliates. 
+PURPOSE 
+The Company has adopted this Policy in order to protect its own IP and minimize the possibility of infringement of Intellectual Property rights of the Company and the third Parties. This IP Policy aims to provide transparent administrative system for the ownership, control and transfer of the IP created and owned by the Company. 
+APPLICABILITY 
+This IP Policy is applicable to all the employees, representatives and agents of the Company including its Subsidiaries and Affiliates. 
+POLICIES, PROCEDURES, AND RECORDS 
+Company shall respect intellectual property (IP) and conduct its business in compliance with the IP-related laws as applicable in the jurisdiction of Republic of India and its agreements with other companies. 
+Company shall actively protect its own IP. 
+Company shall maintain an effective system of IP asset management, including maintaining an inventory and records of IP-related assets and agreements. 
+Company shall not knowingly infringe a third party's intellectual property in its products, services, or components, or disclose or use a third party's trade secrets without the express or implied consent of the owner or as permitted by law. 
+Company shall not knowingly purchase or use counterfeit or other infringing goods and services in running its business, including counterfeit trademark goods or infringing copyright material (such as software, publications, video, audio, or other content). 
+Company shall document and maintain written records of all substantial transactions and uses that involve the exercise of IP rights. (This includes, for example, licenses or assignments of rights; manufacture, reproduction or distribution of patented, trademarked or copyrighted items; and disclosure and use of trade secrets.) 
+Company shall require, through binding policies or agreements with employees and contractors that its personnel comply with the applicable IP laws and the Company's IP policies and IP-related provisions in agreements with other companies. 
+Company shall develop and implement a management system to help ensure that all personnel follow its IP policies. This management system shall encompass all IP-related policies, procedures and adequate and accurate records necessary to implement, measure, and improve Company's IP protection and compliance program. 
+IP COMPLIANCE TEAM 
+Company's IP protection and management shall be implemented through a cross-functional compliance team, overseen by a Director or CFO of the Company or designated senior management. The said compliance team may appoint or engage any advocate or expert from within and/or outside the Company to seek their opinion in carrying out their responsibilities as stated under this IP Policy. 
+SCOPE AND QUALITY OF RISK ASSESSMENT 
+Company shall include in its risk assessment of new products, services, and business opportunities, any relevant IP protection risks. 
+MANAGEMENT OF BUSINESS PARTNERS: 
+Company shall require its business partners to conduct their arrangements with the Company in accordance with Company's relevant IP protection policies. 
+Company shall conduct initial risk assessment and due diligence on all prospective business partners, which shall include an assessment of such companies' IP protection and management. 
+SECURITY AND CONFIDENTIALITY MANAGEMENT 
+Company shall maintain physical security designed to effectively protect trade secrets(where applicable) and other confidential information, and IP-related records, masters, tools, inventory and related materials. 
+Company shall maintain computer and network security effective for protecting trade secrets, other confidential and proprietary information, and IP related records, and for discouraging violations of Company's IP policies on the Company's computers and networks. 
+Company and its personnel shall only make trade secrets and other proprietary information available to third parties on a "need to know" basis, and subject to company procedures and written agreements containing adequate confidentiality and other protections. 
+Company shall execute written confidential or Non-disclosure agreements with third parties prior to disclosure of any confidential information of the Company to any third party (ies). 
+Any IP generated, created or developed by any of the employees/representatives and agents of the Company and/or consultants engaged by the Company, during the term of their employment or engagement as the case may be, for and/or on behalf of the Company, shall be "work made for hire" and shall be assigned by such persons to the Company. Further, the Company shall have the sole and exclusive ownership to such IP generated, developed or created unless otherwise agreed by the Company by way of a written contract or as may be applicable by the relevant IP law. 
+TRAINING AND CAPACITY BUILDING 
+Company shall provide ongoing appropriate level training on IP protection and management to all relevant personnel. 
+Company shall provide specialized training to those personnel responsible for the development and implementation of the IP protection, management, and compliance program. 
+Company shall provide appropriate level training on IP protection and management for relevant supply chain members. 
+MONITORING AND MEASUREMENT 
+Company shall establish and operate a system to monitor its performance in meeting the Company's relevant IP policies. 
+Company shall incorporate the information gained from the IP compliance team through the monitoring system into the overall evaluation of its departments. 
+CORRECTIVE ACTIONS AND IMPROVEMENTS: 
+Company shall maintain a system to track and deal with problems in IP protection, management and compliance found through the monitoring process. The tracking system will identify the corrective action to be taken, the timeline, and the responsible party. 
+Company shall develop and implement an annual or other regular improvement plan for IP protection, management, and compliance. 
+In case of violation/infringement of any IPR such as trademark infringement by any employee/representative or any third party infringing upon the IPR of the Company, the Compliance Team of the Company would first investigate the matter in association with its Advocates and make recommendations to the Director/CFO for resolution of such violation/infringement including need for any legal course of action. 
+IP Licensing and Transfer 
+The Company may license its IP to any of its Subsidiaries, Affiliates or a third party (ies) through various modes of licensing strategy such as: Exclusive licensing, Sole licensing, Non-Exclusive Licensing, Sub-licensing and licensing in general. The Company shall document such IP licensing through a license Agreement where each such license agreement shall define the terms and conditions for the proper use of IP of the Company. 
+The Company may transfer its IP to any of its Subsidiaries, Affiliates or a third party (ies) through a signed IP transfer agreement on the conditions as may be deemed to be fit and proper to the Company. 
+Jurisdiction 
+This Policy shall be governed by the laws of Republic of India and the courts at Gurgaon, Haryana shall have the jurisdiction to the same. 
+Modified on: 30-January-2023 
+English हिंदी 
+Hindi 
+
+অসমীয়া 
+Assamese 
+
+বাংলা 
+Bengali 
+
+ब'र 
+Bodo 
+
+डोगरी 
+Dogri 
+
+ગુજરાતી 
+Gujarati 
+
+ಕನ್ನಡ 
+Kannada 
+
+کشمیری 
+Kashmiri 
+
+कोंकणी 
+Konkani 
+
+मैथिली 
+Maithili 
+
+മലയാളം 
+Malayalam 
+
+Manipuri 
+
+मराठी 
+Marathi 
+
+नेपाली 
+Nepali 
+
+ଓଡିଆ 
+Oriya 
+
+ਪੰਜਾਬੀ 
+Punjabi 
+
+संस्कृत 
+Sanskrit 
+
+Santali 
+
+سنڌي 
+Sindhi 
+
+தமிழ் 
+Tamil 
+
+తెలుగు 
+Telugu 
+
+اردو 
+Urdu 
+
+Welcome to www.policybazaar.com website (the "Site")/ My Account (the "Mobile Application").Policybazaar provides its services to you subject to the following conditions. Before you may use the Site / Mobile Application, you must read and accept all of the terms and conditions in, and linked to, this Terms of Use, the linked Privacy Policy and other Legal and Admin Policies. We strongly recommend that, as you read this ToU, you also access and read the linked information, since it is incorporated into and hereby made part of this ToU. This ToU is effective upon acceptance. Use of any functionality of the Site / Mobile Application constitutes acceptance of this ToU. If this ToU conflicts with any other documents, the ToU will control for the purposes of usage of the Site / Mobile Application. If you do not agree to be bound by this ToU and the Privacy Policy, you may not use the Site / Mobile Application in any way. Be sure to return to this page periodically to review the most current version of the ToU. We reserve the right, at any time, at our sole discretion, to change or otherwise modify the TOU without prior notice, and your continued access or use of this Site / Mobile Application signifies your acceptance of the updated or modified TOU. You understand that in case of your non-compliance (intentional or otherwise) with the Privacy Policy, Terms of Use and other Legal and Admin Policies for access or usage of the Site / Mobile Application, Policybazaar reserves the right to terminate your access to the Site / Mobile Application and/or your account (“collectively referred to as Access”) or remove such non-compliant information (if any) provided by you, or both. 
+By agreeing to these Terms Of Use, you hereby provide a formal mandate to Policybazaar to represent you to the insurer and communicate the grant of a cover to you after effecting the insurance. Such mandate shall be valid for a period of 18 months, unless otherwise agreed between Policybazaar and you. Please note that no mandate is required for pre-underwritten policies or individual policies. 
+1. Description of Services In the Site / Mobile Application, Policybazaar provides users with access to information primarily about Financial and Insurance products and services including but not restricted to General Insurance, Life Insurance products and related services (including but not limited to renewals) (the "Service"). You are responsible for obtaining access to the Site / Mobile Application, and that access may involve third-party fees (such as Internet service provider or airtime charges). In addition, you must provide and are responsible for all equipment necessary to access the Site / Mobile Application. By making use of this Site / Mobile Application, and furnishing your personal / contact details, you hereby agree that you are interested in availing and purchasing the Service(s) that you have selected. You hereby agree that Policybazaar may contact you either electronically or through phone, to understand your interest in the selected products and Service(s) (like renewals, reminders etc.) and to fulfill your demand. You also agree that Policybazaar reserves the right to make your details available to its affiliates and partners and you may be contacted by the affiliates and partners for information and for sales through email, telephone and/or sms. You agree to receive promotional materials and/or special offers from Policybazaar through email or sms. 
+2. License and Site / Mobile Application Access Policybazaar grants you a limited license to access and make personal use of the Site / Mobile Application and the Service. This license does not include any downloading or copying of any kind of information for the benefit of another individual, vendor or any other third party; caching, unauthorized hypertext links to the Site / Mobile Application and the framing of any Content available through the Site / Mobile Application uploading, posting, or transmitting any content that you do not have a right to make available (such as the intellectual property of another party); uploading, posting, or transmitting any material that contains software viruses or any other computer code, files or programs designed to interrupt, destroy or limit the functionality of any computer software or hardware or telecommunications equipment; any action that imposes or may impose (in Policybazaar's sole discretion) an unreasonable or disproportionately large load on Policybazaar's infrastructure; or any use of data mining, robots, or similar data gathering and extraction tools. You may not bypass any measures used by Policybazaar to prevent or restrict access to the Site / Mobile Application. Any unauthorized use by you shall terminate the permission or license granted to you by Policybazaar. By using the Site / Mobile Application you agree not to: (i) use this Site / Mobile Application or its contents for any commercial purpose; (ii) make any speculative, false, or fraudulent transaction or any transaction in anticipation of demand; (iii) access, monitor or copy any content or information of this Site / Mobile Application using any robot, spider, scraper or other automated means or any manual process for any purpose without our express written permission; (iv) violate the restrictions in any robot exclusion headers on this Site / Mobile Application or bypass or circumvent other measures employed to prevent or limit access to this Site / Mobile Application; (v) take any action that imposes, or may impose, in our discretion, an unreasonable or disproportionately large load on our infrastructure; (vi) deep-link to any portion of this Site / Mobile Application (including, without limitation, the purchase path for any service) for any purpose without our express written permission; or (vii) "frame", "mirror" or otherwise incorporate any part of this Site / Mobile Application into any other website without our prior written authorization. 
+3. Eligibility The Service is not available to minors under the age of 18 or to any users suspended or removed from the system by Policybazaar for any reason. Users may not have more than one active account. Additionally, users are prohibited from selling, trading, or otherwise transferring their accounts to another party. If you do not qualify, you may not use the Service or the Site / Mobile Application. 
+4. Your Account In consideration of your use of the Site / Mobile Application, you represent that you are of legal age to form a binding contract and are not a person barred from receiving services under the laws of India or other applicable jurisdiction and will only use the Site / Mobile Application to make legitimate purchases for you or for another person for whom you are legally authorized to act (and will inform such other persons about the ToU and/or Privacy Policy) that apply to the purchase you have made on their behalf (including all rules and restrictions applicable thereto). You also agree to provide true, accurate, current and complete information about yourself as prompted by the Site / Mobile Application. If you provide any information that is untrue, inaccurate, not current or incomplete (or becomes untrue, inaccurate, not current or incomplete), or Policybazaar has reasonable grounds to suspect that such information is untrue, inaccurate, not current or incomplete, Policybazaar has the right to suspend or terminate your account and refuse any and all current or future use of the Site / Mobile Application (or any portion thereof). If you use the Site / Mobile Application, you are responsible for maintaining the confidentiality of your account and password, and for restricting access to your computer. You agree to accept responsibility for all activities that occur under your account or password. Because of this, we strongly recommend that you exit from your account at the end of each session. You agree to notify Policybazaar immediately of any unauthorized use of your account or any other breach of security. Policybazaar reserves the right to refuse service, terminate accounts, or remove or edit content in its sole discretion. Notwithstanding the above, we retain the right at our sole discretion to deny access to anyone to the Site / Mobile Application and the Services we offer, at any time and for any reason, including, but not limited to, for violation of the ToU or Privacy Policy. Additional terms and conditions will apply to your purchase of Services that you select. Please read these additional terms and conditions carefully. You agree to abide by the terms and conditions of purchase imposed by any service provider with whom you elect to deal, including, but not limited to, payment of all amounts when due and compliance with the service provider's rules and restrictions regarding use of products, and/or Services. You agree that any violation of any such service provider's rules and restrictions may result in cancellation of your purchase(s), in your being denied access to the applicable service(s), in your forfeiting any monies paid for such Services, and/or in our debiting your account for any costs we incur as a result of such violation. 
+5. Submitted Content Policybazaar does not claim ownership of any materials you make available through the Site / Mobile Application. At Policybazaar's sole discretion, such materials may be included in the Service in whole or in part or in a modified form. With respect to such materials you submit or make available for inclusion on the Site / Mobile Application, you grant Policybazaar a perpetual, irrevocable, non-terminable, worldwide, royalty-free and non-exclusive license to use, copy, distribute, publicly display, modify, create derivative works, and sublicense such materials or any part of such materials (as well as use the name that you submit in connection with such submitted content). You hereby represent, warrant and covenant that any materials you provide do not include anything (including, but not limited to, text, images, music or video) to which you do not have the full right to grant the license specified in this Section 4. We take no responsibility and assume no liability for any submitted content posted or submitted by you. We have no obligation to post your comments; we reserve the right in our absolute discretion to determine which comments are published on the Site / Mobile Application. If you do not agree to these terms and conditions, please do not provide us with any submitted content. You agree that you are fully responsible for the content you submit. You are prohibited from posting or transmitting to or from this Site / Mobile Application: (i) any unlawful, threatening, libelous, defamatory, obscene, pornographic, or other material or content that would violate rights of publicity and/or privacy or that would violate any law; (ii) any commercial material or content (including, but not limited to, solicitation of funds, advertising, or marketing of any good or services); and (iii) any material or content that infringes, misappropriates or violates any copyright, trademark, patent right or other proprietary right of any third party. You shall be solely liable for any damages resulting from any violation of the foregoing restrictions, or any other harm resulting from your posting of content to this Site / Mobile Application. 
+6. Disclaimer of Liability and Warranty The Content, Products, and Services Published on this Site / Mobile Application may include inaccuracies or errors, Including Pricing errors. We do not guarantee the accuracy of , and disclaim all liability for any errors or other inaccuracies relating to the information and description of the content, products, and services we expressly reserves the right to correct any pricing errors on the Site / Mobile Application and/or on pending reservations made under an incorrect price. Policybazaar makes no representation about the suitability of the information, Software, products, and services contained on this Site / Mobile Application for any purpose, and the inclusion or offering of any products or services on this Site / Mobile Application does not constitute any endorsement or recommendation of such products or services. All such information, software, products, and services are provided "AS IS" without warranty of any kind. Policybazaar disclaims all warranties and conditions that this Site / Mobile Application, its services or any email sent from Policybazaar, its affiliates, and/or their respective or associated service providers are free of viruses or other harmful components. Policybazaar hereby disclaims all warranties and conditions with regard to this information, software, products, and services, including all implied warranties and conditions of merchantability, fitness for a particular purpose, title, and no infringement. The service providers providing services on this Site / Mobile Application are independent affiliates and Policybazaar are not liable for the acts, errors, omissions, representations, warranties, breaches or negligence of any such service providers or for any personal injuries, death, property damage, or other damages or expenses resulting therefore. Policybazaar and its affiliates have no liability and will make no refund in the event of any delay, cancellation, strike, force majeure or other causes beyond their direct control, and they have no responsibility for any additional expense omissions delays or acts of any government or authority. In no event shall Policybazaar and/or its affiliates be liable for any direct, indirect, punitive, incidental, special, or consequential damages arising out of, or in any way connected with, your access to, display of or use of this Site / Mobile Application or with the delay or inability to access, display or use this Site / Mobile Application (including, but not limited to, your reliance upon opinions appearing on this Site / Mobile Application; any computer viruses, information, software, linked sites, products, and services obtained through this Site / Mobile Application; or otherwise arising out of the access to, display of or use of this Site / Mobile Application) whether based on a theory of negligence, contract, tort, strict liability, or otherwise, and even if Policybazaar and/or its affiliates their respective service providers have been advised of the possibility of such damages. 
+7. Disclaimer of Online Availability,Impressions, And Click-Throughs In addition to the other disclaimers and limitations discussed in this notice, there are no guarantees and no warranties regarding online availability, impressions, and click-through of www.policybazaar.com, its web pages, and any material, information, links, or content presented on the web pages at www.policybazaar.com. Policybazaar.com, its web pages, and any material, information, links, or content presented on the web pages at www.policybazaar.com, may be unavailable for online access at anytime. Advertising sponsors and advertising,if any and if permitted, must be approved by Policybazaar before the posting of any advertising material, information, links, content, banners, and graphics on www.policybazaar.com. Policybazaar reserves the right to accept or to reject any advertising sponsor or any advertising for any reason 
+8. Cancellation & Refund/Chargeback Terms and Conditions (a) Free look period Cancellation and Refund As per the IRDAI rules and regulations, you have the right to cancel your insurance policy within 30(thirty) days from the date of (online) receipt of insurance policy (referred to as “Free look period”) and refund of your premium amount shall be processed as per the applicable process and procedures followed by the insurer. This Free look facility can be availed only for Life and Health insurance policies, subject to certain other terms and conditions specified by IRDAI. We encourage all our customers to read the insurance policy document carefully and avail the free look facility in case the terms and conditions of the insurance policy document don’t match your insurance requirements. Further, you understand that once you place a cancellation request within the Free look period, the policy gets cancelled and entire premium is refunded to you subject to deduction of (i) charges pertaining to medical tests conducted (ii) administrative and service cost like stamp duty etc. and; (iii )Charges for mortality for the period the policy was in force. Please note such deduction is at the sole discretion of the insurer. 
+All payments with respect to refunds as stated under this paragraph 1 shall be the sole responsibility of the insurer per the rules and regulations laid down by the IRDAI. You understand that Policybazaar has tied up with RBI authorized payment gateways to allow you to make online payments towards your insurance premium amount and is only acting as a mere facilitator and providing its assistance to its customers for speedy refunds. 
+(b) Chargebacks You (cardholder) may dispute a transaction carried out through our Website and file a Charegback with your issuing bank for the reversal of that transaction. Chargeback allows transactions to be reversed by you under specified circumstances such as, on account of (i) alleged forgery of the card number / bank account or other details (ii) any charge/debit made on a card that has been listed as a hot listed card or otherwise listed on the card association (Visa, MasterCard, etc.) warning bulletins (iii) duplicate processing of the transaction; or (iv) for other reasons as per applicable rules and guidelines issued by RBI, card Associations, your card/payment instrument issuing bank etc. However, we reserve the right to reject a Chargeback, including but not limited to, under the following circumstances: 
+1. In the event your medical tests or underwriting is in process with your chosen insurer, not exceeding a period of 3 months from the date of your insurance policy application 
+2. In the event there is any delay caused on the part of the insurer in conducting medical tests or during the process of medical underwriting or issuance of insurance policy or any service provided by the insurer in connection with the insurance policy issuance, not exceeding a period of 3 months from the date of your insurance policy application 
+3. In case your insurance policy application is rejected by the insurer, post your medical test 
+Our Company shall not be liable to you, in any form or manner whatsoever, for any claims, disputes, proceedings which may arise in connection with Chargebacks initiated by you in the circumstances as specified under (a), (b) and (c) herein above. 
+9. Additional Terms and Conditions of proposal form (applicable for health insurance products only): (i) You hereby declare, on your behalf and on behalf of all persons proposed to be insured, that the statements, answers and/ or particulars given by you are true and complete in all respects to the best of your knowledge and that you are authorized to propose on behalf of these other persons. (ii) You understand that the information provided by you will form the basis of the insurance policy, is subject to the Board approved underwriting policy of the insurer and that the policy will come into force only after full payment of the premium chargeable. (iii) You further declare that you will notify in writing any change occurring in the occupation or general health of the life to be insured/proposer after the proposal has been submitted but before communication of the risk acceptance by the insurance company. (iv) You declare that you consent to the insurance company seeking medical information from any doctor or hospital who/which at any time has attended on the person to be insured/proposer or from any past or present employer concerning anything which affects the physical or mental health of the person to be insured/proposer and seeking information from any insurer to whom an application for insurance on the person to be insured/proposer has been made for the purpose of underwriting the proposal and/or claim settlement. (v) You authorize the Policybazaar/insurance company to share information pertaining to your proposal including the medical records of the insured/ proposer for the sole purpose of underwriting the proposal and/or claims settlement and with any Governmental and/or Regulatory authority. (vi) You consent to and authorize any of insurance company’s authorized representatives not being direct employees of the company to seek medical information required for the purpose of policy issuance or claim settlement under this policy from any hospital/medical practitioner that you or any person proposed to be insured/insured has attended or may attend in future concerning any disease or illness or injury. 
+10. You understand agree that (section 41 of Insurance Act) a) No person shall allow or offer to allow, either directly or indirectly, as an inducement to any person to take out or renew or continue an insurance in respect of any kind of risk relating to lives or property in India, any rebate of the whole or part of the commission payable or any rebate of the premium shown on the policy, nor shall any person taking out or renewing or continuing a Policy accept any rebate, except such rebate as may be allowed in accordance with the published prospectuses or tables of the insurers. b) Any person making default in complying with the provision of this section shall be liable for a penalty which may extend to ten lakh rupees. 
+11. Customer Due Diligence requirements (CDD) You agree and acknowledge that for undertaking any financial transaction through the website, Our Company may undertake client/customer due diligence measuresers and seek mandatory information required for KYC purpose which as a customer you are obliged to give, while facilitating your request of insurance requirements with the insurance company(ies), in accordance with applicable laws and rules. Where required, you hereby consent to and authorize Our Company to obtain your credit information through authorized entities. Our Company may obtain sufficient information to establish, to its satisfaction or the insurance company, the identity of each new customer, and the purpose of the intended nature of insurance relationship between you and the insurance company(ies). You agree and understand that you shall ensure that any payment towards insurance premium is remitted only through your bank account or from a joint bank account in which you are a joint holder. In the event, payment towards insurance premium is remitted through a bank account opened in the name of a third party(i.e. not being in your name), you agree and acknowledge that Our Company can undertake enhanced due diligence measures(including any documentation), to satisfy itself relating to customer due diligence requirements. You further agree and acknowledge that, in line with the requirements and obligations under the PMLA Act and rules, all refunds shall be processed by the insurance company(ies) through us to the bank account which was used to remit payment of insurance premium. 
+12. License Disclaimer Nothing on any Policybazaar website shall be construed as conferring any license under any of Policybazaar's or any third party's intellectual property rights, whether by estoppel, implication, or otherwise. 
+13. Local Laws Policybazaar is compliant as per the local, state and central laws. We endeavour to provide information under its control or possession, or assistance to any Government agency which is lawfully authorised to investigate or protect cybersecurity activities, for the purposes of verification of identity, or for the prevention, detection, investigation, or prosecution, of offences under any law for the time being in force, or for cyber security incidents as soon as possible, but not later than thirty six hours of the receipt of an order or as per the timelines specified in any government or regulatory order. Accordingly, our Grievance officer: [PERSON_SCRUBBED] team is authorized to receive and acknowledge any order, notice or direction issued by the Appropriate Government, any competent authority, or a court of competent jurisdiction. Policybazaar controls and operates this Website from its headquarters in Gurgaon, India and makes no representation that the materials on the website are appropriate or available for use in other locations. If you use this Website from other locations, you are responsible for compliance with applicable local laws including but not limited to the export and import regulations of other countries. Unless otherwise explicitly stated, all marketing or promotional materials found on this Website are solely directed to individuals, companies or other entities located in India and comply with the laws prevailing for the time being in force in India. Disputes if any shall be subject to the exclusive jurisdiction of Courts at Gurgaon. 
+14. Limitation of Liability You expressly understand and agree that Policybazaar and its subsidiaries, affiliates, officers, employees, agents, partners and licensors shall not be liable to you for any direct, indirect, incidental, special, consequntial or exemplary damages, including, but not limited to, damages for loss of profits, goodwill, use, data or other intangible losses (even if Policybazaar has been advised of the possibility of such damages), resulting from use of the Site / Mobile Application, content or any related services. If, despite the limitation above, Policybazaar or its Affiliates are found liable for any loss or damage which arises out of or in any way connected with any of the occurrences described above, then the liability of Policybazaar and/or Its Affiliates will in no event exceed, in the aggregate, the greater of (a) the service fees you paid to Policybazaar in connection with such transaction(s) on this Site / Mobile Application, or (b) Rupees One Hundred only (INR 100) The limitation of liability reflects the allocation of risk between the parties. The limitations specified in this section will survive and apply even if any limited remedy specified in these terms is found to have failed of its essential purpose. The limitations of liability provided in these terms inure to the benefit of Policybazaar, Its affiliates, and/or their respective service providers. 
+15. Indemnity You agree to indemnify and hold Policybazaar (and its officers, directors, agents, subsidiaries, joint ventures, and employees) harmless from any and against any claims, causes of action, demands, recoveries, losses, damages, fines, penalties or other costs or expenses of any kind or nature, including reasonable attorneys' fees, or arising out of or related to your breach of this ToU, your violation of any law or the rights of a third party, or your use of the Site / Mobile Application. 
+16. Electronic Communication When you use the Site / Mobile Application or send emails to Policybazaar, you are communicating with Policybazaar electronically. You consent to receive communications from Policybazaar electronically (including your email ID and WhatsApp). Policybazaar may communicate with you by email or by posting notices on the Site / Mobile Application or by phone or usually available means of communication (including WhatsApp). You agree that all agreements, notices, disclosures and other communications that we provide to you electronically satisfy any legal requirement that such communications be in writing. 
+17. Site-Provided Email and Postings The Site / Mobile Application may provide users with the ability to send email messages to other users and non-users and to post messages on the Site / Mobile Application. Policybazaar is under no obligation to review any messages, information or content ("Postings") posted on the Site / Mobile Application by users and assumes no responsibility or liability relating to any such Postings. Notwithstanding the above, Policybazaar may from time to time monitor the Postings on the Site / Mobile Application and may decline to accept and/or remove any email or Postings. You understand and agree that you shall not to use any functionality provided by the Site / Mobile Application to post content or initiate communications or host, display, upload, modify, publish, transmit, store, update or share any information that contain: (i) Any unlawful, harmful, threatening, abusive, harassing, defamatory, vulgar, obscene, profane, hateful, racially, ethnically or otherwise objectionable material of any kind, including, but not limited to, any material which encourages conduct that would constitute a criminal offense, give rise to civil liability or otherwise violate any applicable local, state, national or international law for the time being in force or is defamatory, obscene, pornographic, paedopholic, invasive of another privacy including bodily privacy, insulting or harassing on the basis of gender, libellous, racially or ethnically objectionable, relating or encouraging money laundering or gambling, or otherwise inconsistent with or contrary to the laws in force; (ii) Advertisements or solicitations of any kind; (iii) Impersonate others or provide any kind of false information or belongs to another person and to which the user does not have any right; (iv) Personal information such as messages which state phone numbers, account numbers, addresses, or employer references.; (v) Messages by non-spokesperson employees of Policybazaar purporting to speak on behalf of Policybazaar or containing confidential information or expressing opinions concerning Policybazaar; (vi) Messages that offer unauthorized downloads of any copyrighted or private information or infringes any patent, trademark, copyright or other proprietary rights; (vii) Multiple messages placed within individual folders by the same user restating the same point; (viii) Chain letters of any kind; (ix) Identical (or substantially similar) messages to multiple recipients advertising any product or service, expressing a political or other similar message, or any other type of unsolicited commercial message; (x) is harmful to child; (xi) deceives or misleads the addressee about the origin of the message or knowingly and intentionally communicates any information which is patently false or misleading in nature but may reasonably be perceived as a fact; (xii) impersonates another person; (xiii) threatens the unity, integrity, defence, security or sovereignty of India, friendly relations with foreign States, or public order, or causes incitement to the commission of any cognisable offence or prevents investigation of any offence or is insulting other nation; (xiv) contains software virus or any other computer code, file or program designed to interrupt, destroy or limit the functionality of any computer resource; or (xv) is patently false and untrue, and is written or published in any form, with the intent to mislead or harass a person, entity or agency for financial gain or to cause any injury to any person. This prohibition includes but is not limited to a) Using Policybazaar to send messages to people who don't know you or who are unlikely to recognize you as a known contact; b) Using Policybazaar to connect to people who don't know you and then sending unsolicited promotional messages to those direct connections without their permission; and c) Sending messages to distribution lists, newsgroup aliases, or group aliases. 
+18. Links The Site / Mobile Application or third parties may provide links to other World Wide Web sites or resources. Because Policybazaar has no control over such sites and resources, you acknowledge and agree that Policybazaar is not responsible for the availability of such external sites or resources, and does not endorse and is not responsible or liable for any content, advertising, products or other materials on or available from such sites or resources. You further acknowledge and agree that Policybazaar shall not be responsible or liable, directly or indirectly, for any damage or loss caused or alleged to be caused by or in connection with use of or reliance on any such content, goods or services available on or through any such Site / Mobile Application or resource. 
+19. Access to Password Protected/Secure Areas Access to and use of password protected and/or secure areas of the Site / Mobile Application is restricted to authorized users only. Unauthorized individuals attempting to access these areas of the Site / Mobile Application may be subject to prosecution. 
+20. Modification and Notification of Changes Policybazaar reserves the right to make changes to the Site / Mobile Application, related policies and agreements, this ToU and the Privacy Policy at any time. If Policybazaar makes a material modification to this ToU, it may notify you by: (i) displaying a prominent announcement above the text of this ToU or the Privacy Policy, as appropriate, for thirty (30) days, being deemed sufficient notification, of such changes. After notice of a modification to the ToU or the Privacy Policy has been posted for 30 days, the notice will be removed. If you have not used the Site / Mobile Application for more than 30 days, you should check the ToU and/or Privacy Policy prior to any further use of the Site / Mobile Application. Should you wish to terminate your account due to a modification to the TOU or the Privacy Policy, you may do so by sending an email with the subject line "Termination" to the following email address: [EMAIL_2]. If you choose to continue using the Site / Mobile Application, you agree that by doing so you will be deemed to accept the new ToU or Privacy Policy, as relevant. 
+21. Trademarks The trademarks, logos and service marks ("Marks") displayed on the Site / Mobile Application are the property of Policybazaar/its parent company and other associated parties and service providers. Users are prohibited from using any Marks for any purpose including, but not limited to use as metatags on other pages or sites on the World Wide Web without the written permission of Policybazaar or such third party which may own the Marks. All information and content including any software programs available on or through the Site / Mobile Application ("Content") is protected by copyright. Users are prohibited from modifying, copying, distributing, transmitting, displaying, publishing, selling, licensing, creating derivative works or using any Content available on or through the Site / Mobile Application for commercial or public purposes. 
+22. Survival of Terms After Agreement Ends Notwithstanding any other provisions of this ToU, or any general legal principles to the contrary, any provision of this ToU that imposes or contemplates continuing obligations on a party will survive the expiration or termination of this ToU. 
+23. General If any of these conditions are deemed invalid, void, or for any reason unenforceable, the parties agree that the court should endeavor to give effect to the parties’ intentions as reflected in the provision, and the unenforceable condition shall be deemed severable and shall not affect the validity and enforceability of any remaining condition. Headings are for reference purposes only and do not limit the scope or extent of such section. This ToU and the relationship between you and Policybazaar will be governed by the laws of the India without regard to its conflict of law provisions. You and Policybazaar agree to submit to the personal jurisdiction of the courts located in Gurgaon jurisdiction with respect to any legal proceedings that may arise in connection with this ToU. The failure of Policybazaar to act with respect to a breach by you or others does not waive its right to act with respect to subsequent or similar breaches. Policybazaar does not guarantee it will take action against all breaches of this ToU. Except as otherwise expressly provided in this ToU, there shall be no third-party beneficiaries to this ToU. This ToU constitutes the entire agreement between you and Policybazaar and governs your use of the Site / Mobile Application, superseding any prior agreements between you and Policybazaar with respect to the Site / Mobile Application. 
+Modified on: 28-04-2026 
+PolicyBazaar intends to provide clear and unbiased information about insurance products and services. The information and data are generic in nature. Our efforts are to offer unbiased, accurate and responsible data to the best of our ability. We are however, in no manner or form responsible for any discrepancies in the data published on our website/ mobile application 
+There is no intention or purpose of violating any intellectual property or ancillary rights. All information provided on the website/portal/ mobile application. PolicyBazaar is subject to it’s discretion and is likely to change without any notice. Though, any changes in public utility will be communicated on our website/portal/ mobile application. 
+Although we have tried to maintain high standards in quality, clarity and accuracy of the material posted on the website/portal/ mobile application. PolicyBazaar is not legally responsible for the same in any manner what so ever. 
+Employees, partners and associated staff of PolicyBazaar are not accountable for any loss, harm or damage that occurs or may occur or arise from the usage of information from the website/portal/ mobile application. Customers are advised to use their own discretion in such matters. 
+It is important to understand that insurance is a subject matter of solicitation and market risks. It is the responsibility of the customer to understand the limitations of insurance policies and the risks involved, and under no circumstance, form or manner, do we take any liability in such cases.We also recommend you to please read the subject and offer documents carefully. The information provided on the website/portal/ mobile application is for financial and insurance purposes. 
+It is a mutual understanding between us and the customers that their association with the website/portal/ mobile application will be at the customer's sole discretion and risk. 
+You hereby agree and confirm that you shall be solely responsible for the authenticity of the document uploaded here. We are acting only as a facilitator and claim acceptance or rejection is the sole discretion of the insurer. 
+Visitors to this website/portal/ mobile application and every third party is hereby informed that the owners of this website/portal/ mobile application, viz., Policybazaar Insurance Brokers Private Limited (formerly known as Policybazaar Insurance Web Aggregator Private Limited) , are not the agents, corporate agents, related party or intermediaries of the insurers, whose products are dealt with in this website/portal/ mobile application. They are also not the sub-agents or sub-intermediaries of the agents and intermediaries of the respective insurers. Though endeavour is made to make correct policy/product comparisons, quotes, features, etc., based on the information provided by the insurers, it is made abundantly clear that Policybazaar Insurance Brokers Private Limited (formerly known as Policybazaar Insurance Web Aggregator Private Limited) , its directors, shareholders, officers and employees and Policybazaar.com are in no way responsible to or liable for any one for his/her investment decision, and every prospect/ investor/policyholder shall be solely responsible for the consequences of his/her decision. 
+Modified on: 30-January-2023 
+Service TAT Procedure & Processes Service TAT - Health 
+In accordance with the Insurance e-Commerce Guidelines issued by IRDAI on 9th March 2017, Company shall follow the following service TAT for the online sale of insurance products through its ISNP www.policybazaar.com. The Company shall endeavor to follow the below-mentioned service level TATs subject to receipt of necessary information and documents from insurers: 
+Policyholder servicing turnaround times are as follows: 
+Service parameters Maximum TAT* (calendar days) The turnaround time to be calculated from 
+Written communication of decisions on the proposal / raising additional requirements on the proposal 7 days Date of receipt of the proposal or the date of receipt of any requirement called for, whichever is later 
+Requests for refund including free look cancellation, surrender and withdrawal; refund of proposal deposit; refund of outstanding proposal deposit, if any 7 days Date of receipt of (a) request, or (b) last necessary document, whichever is later 
+Post policy servicing requests 7 days Date of receipt of (a) request, or (b) last necessary document, whichever is later 
+Resolution of Grievance 14 days Endeavor to provide a resolution on the Grievance within 14 Days of receipt of Grievance 
+*The TATs are defined for raising the customer requirements / grievances and coordinating with the respective insurers for resolving the service issues that are dependent on the insurers for resolution. Policybazaar will not be in breach of the TATs if the matter is pending resolution from the insurer. 
+Service TAT - Life 
+Policyholder servicing turnaround times are as follows: 
+Service parameters Maximum TAT* (calendar days) The turnaround time to be calculated from 
+Written communication of decisions on the proposal / raising additional requirements on the proposal/decision on proposal 7 days Date of receipt of the proposal or the date of receipt of any requirement called for, whichever is later 
+Post policy servicing requests 7 days Date of receipt of (a) request, or (b) last necessary document, whichever is later 
+Requests for refund towards free look cancellation, surrender and withdrawal; refund of proposal deposit; refund of outstanding proposal deposit, if any 15 days Date of receipt of request/last necessary document, whichever is later 
+Resolution of Grievance 14 days Endeavor to provide a resolution on the Grievance within 14 Days of receipt of Grievance 
+*The TATs are defined for raising the customer requirements / grievances and coordinating with the respective insurers for resolving the service issues that are dependent on the insurers for resolution. Policybazaar will not be in breach of the TATs if the matter is pending resolution from the insurer. 
+Service TAT - Motor, Two Wheeler & Travel 
+Policyholder servicing turnaround times are as follows: 
+Service parameters Maximum TAT* (calendar days) Turnaround time to be calculated from 
+Written communication of decisions on the proposal / raising additional requirements on the proposal 7 days Date of receipt of the proposal or the date of receipt of any requirement called for, whichever is later 
+Requests for refund towards free look cancellation, surrender and withdrawal; refund of proposal deposit; refund of outstanding proposal deposit, if any 15 days* Date of receipt of request/last necessary document, whichever is later 
+Post policy Servicing requests 7 days Date of receipt of (a) request, or (b) last necessary document, whichever is later 
+Resolution of Grievance 14 days Endeavor to provide a resolution on the Grievance within 14 Date of receipt of Grievance 
+*The TATs are defined for raising the customer requirements / grievances and coordinating with the respective insurers for resolving the service issues that are dependent on the insurers for resolution. Policybazaar will not be in breach of the TATs if the matter is pending resolution from the insurer. 
+HEALTH INSURANCE : Procedures, processes and timelines of post-sales servicing (in accordance with Schedule III of Insurance e-commerce guidelines) 
+This document has detailed information on the procedures, processes and timelines for post sales servicing. If in case, you want to avail any of these services, you may do so by: Sending your request at our email id [EMAIL_2] from your registered email id. 
+Issuance and crediting of the Policy document / Certificate of Insurance / Proposal form 
+Turnaround time is 15 calendar days from the date of receipt of complete documents. 
+Organizing medical checkup and submission of medical reports 
+Medical checkups are required by the Insurers per the plan that the customer has procured. If the plan requires a medical check up - once customer has made the payment of the recently purchased online plan, he/she would be routed to complete the next steps i.e. Schedule Medical (if applicable). 
+Issuance of endorsement 
+An endorsement is issued to the policyholder whenever any contractual changes (permitted by the plan/policy) are requested by the policyholder, accepted by the Insurer and made in the policy. Please refer to sections (d), (g), (l) and (n) of this document for types of changes and their respective documentation. 
+The turnaround time is 15 business days from the date of receipt of complete documents. 
+Change of Policy Terms and Conditions/Details Change 
+Correction of Date of Birth (DOB): Change of DOB request means a change or correction in the Date of Birth of the policyholder, life insured or nominee / trustee. 
+Documents required to carry out the request are: 
+Date of Birth Proof 
+Additional Premium (wherever applicable due to change of DOB) 
+The turnaround time is 15 business days from the date of receipt of complete documents 
+Increase in sum assured / Decrease in Sum assured: As per policy contract, this transaction is allowed only the time of renewal. 
+Documents required to carry out the request are: 
+Change Request form (wherever applicable) 
+Premium (wherever applicable) 
+Medicals (wherever applicable) 
+The turnaround time is 15 business days from the date of receipt of complete documents. 
+Correction of Gender: Change in Gender means updating of correct Gender in Customer’s Policy. 
+Documents required 
+ID Proof in which DOB should match with our records. 
+Premium (wherever applicable due to change of Gender). 
+The turnaround time is 10 business days from the date of receipt of complete documents 
+Change of Name/Address 
+Change of name: If in case, you want to place request for change of name, you are requested to submit below mentioned requirements. 
+Documents: 
+A valid name change proof (on which customer's DOB should match with our records) DOB Proof should be in DD-MM-YY order 
+Name Change affidavit (as per state value) attested by first class magistrate 
+The turnaround time is 15 business days from the date of receipt of complete documents 
+Change of address: [ADDRESS_1]. 
+Documents: 
+Self-Attested valid address Proof of new address 
+Turnaround time is 15 business days from the date of receipt of complete documents 
+LIFE INSURANCE : Procedures, processes and timelines for Pre- Sales solicitation of insurance policies. 
+E-Quote generation on the digital platform: 
+The E-Quote for a customer is generated once he/she fills up the basic details like DOB, Gender, Smoker/non smoker, Cover Amount, personal details – Name, mobile, email ID. 
+Plan selection & redirection to Product page: 
+Upon E-Quote generation customer can check the Quotes from various insurance companies and select any insurance company’s plan that the customer wishes to purchase, he will then be redirected to product page for that insurer which lists down all the details of the plan selected and gives option to select riders. 
+Redirection to Payment Gateway: 
+Customer is redirected to the payment gateway ( PG) page and premium payment is made by him/her. Customer has various payment options to pay the initial premium at the time of application for example - through internet banking, debit card, credit card and wallets. These options are available on the payment page of the proposal form journey on our website/ mobile application. This might change from time to time. Apart from this, standing instruction option is also available to pay future renewal premiums. Once customer has made the payment online, he/she would be directed to complete the next steps i.e. Fill Proposal form, Upload Documents & Schedule Medical (if applicable). 
+For any sales related queries, the customer can call us on: 1800-419-7713 
+LIFE INSURANCE : Procedures, processes and timelines for Post Sales servicing of insurance policies 
+Filling up the proposal form: 
+Underwriting of insurance proposals is done basis the disclosures by the life insured/proposer in the proposal form, hence it is mandatory to verify the details filled in the proposal form and authenticate them through OTP (One-time password) authentication. 
+On completion of payment and proposal form filling, a copy of proposal form (PDF) along with payment acknowledgment will be sent to the customer’s registered email ID. 
+The proposal form journey consists of below sections: 
+Personal Details – This section contains details like name, contact details, education, nationality 
+Employment details– This section contains details like employment like salaried / self employed, name of employer, designation, income 
+Address Details – This section contains details like Address, City & Pin Code. 
+Insurance history – This section contains details on any other insurance cover 
+Nominee details – This section contains details on nomination like name, relation 
+Lifestyle & well-being – This section contains details like height, weight, travel & adventure 
+Health– This section contains details regarding medical disclosure on any previous investigations, diagnosis or treatment 
+OTP (One-time password) authentication – Customer needs to enter the OTP to authenticate the details provided in the proposal form. OTP is sent on customer’s mobile & email with a validity of 30 minutes. 
+Review & acceptance – This section contains details of all the information filled up in previous sections for easy review and acceptance of proposal by the customer. 
+Document Upload: 
+In upload documents section, customer has to upload self-attested copy of below mentioned documents: 
+Photograph 
+Address proof (communication & permanent address) 
+Identity proof 
+Income proof 
+Schedule Medicals: 
+In schedule medical section, the customer needs to select a preferred date and time for medicals. The medicals can either be at customer’s residence or he / she will be required to visit the insurers empanelled diagnostic centres. Details of these are available on schedule medical page and in case of any changes, customer will be informed accordingly. 
+Policy underwriting & decision of policy issuance is made by the insurer. Once the policy is issued, policy pack will be sent to customer at his / her communication address as selected on the proposal form by the insurer but the soft copy of the issued policy shall be sent to customer’s email ID by Policy bazaar 
+Change of Policy Terms and Conditions/Details Change 
+Correction of Date of birth: Change of DOB request means a change or correction in the Date of Birth of the policyholder, life insured or nominee 
+Documents required: 
+DOB change form (for all policy numbers) 
+Self attested Date of Birth Proof 
+Premium (wherever applicable due to change of DOB) 
+Revised Illustration duly signed 
+Turnaround time is 10 days from the date of receipt of complete documents 
+Collection of renewal premiums and remittance to insurers: 
+Select the insurer for which you wish to pay the renewal premium. 
+Input policy number for which premium is due. 
+Enter DOB of the life insured. 
+Pay amount due on the Payment Gateway through internet banking, debit card, credit card 
+Receipt for renewal payment will be sent to registered Email Id in 2 days from date of transaction. 
+For any service related queries, customer can contact us on 1800-258-5970 or Email us at [EMAIL_3] 
+Process Timelines: 
+Process Timeline 
+Filling up of proposal form 45 Days 
+Electronic copy of proposal form and payment acknowledgement 5 Days 
+One Time Password (OTP) for authentication of details mentioned in proposal form 10 Mins 
+KYC documentation The Customer relationship team will follow up on completion of proposal form 
+Medical scheduling The Customer relationship team will follow up on completion of proposal form 
+Acceptance of proposal form 15 days post completion of documentation & medicals, if any 
+Refund 15 days from the date of underwriting 
+MOTOR & TWO WHEELER : Procedures, processes and timelines of post-sales servicing. 
+This document has detailed information on the procedures, processes and timelines for post sales servicing. If in case, you want to avail any of these services, you may do so by: Sending your request at our email id [EMAIL_2] from your registered email id. 
+Issuance and crediting of the Policy document / Certificate of Insurance / Proposal form 
+The turnaround time for issuance and crediting of policy is 7 (seven) calendar days from the date of receipt of complete documents by the Insurer. 
+Organizing inspection and submission of video inspection report: 
+Once customer has made the payment of the purchased online plan, he/she would be routed to complete the next steps i.e. Schedule an Inspection (if applicable). 
+Issuance of endorsement 
+An endorsement is issued to the policyholder whenever any contractual changes are accepted and made in the policy. Please refer to below sections of this document for types of changes and their respective documentation 
+The turnaround time is 15 (fifteen) calendar days from the date of receipt of complete documents by the Insurer. 
+Change of Policy Terms and Conditions/Details Change 
+Correction of Date of Birth(DOB): Change of DOB request means a change or correction in the Date of Birth of the policyholder, life insured or nominee / Trustee. 
+Documents required: 
+DOB change form (for all policy numbers) 
+Self attested Date of Birth Proof 
+Premium (wherever applicable due to change of DOB) 
+Revised Illustration duly signed 
+Vehicles details change 
+Registration Certificate (RC) 
+Premium (wherever applicable due to change in NCB, IDV, Ownership transfer, CC Fuel type, CNG addition, MFG year, Legal liablity for paid driver & model and variant). 
+The turnaround time is 15 (fifteen) calendar days from the date of receipt of complete documents by the Insurer. 
+Effective date of coverage change: 
+As per contract. A customer can change on the basis of previous year policy 
+Documents required: 
+Previous year policy 
+Turnaround time is 15 calendar days from the date of receipt of complete documents 
+Change of Name/Address 
+Change of name: If in case, you want to place request for change of name, you are requested to submit below mentioned requirements. 
+Documents: 
+RC Copy 
+Previous year policy copy 
+Change of address: [ADDRESS_1]
+Documents: 
+Self-Attested valid address Proof of new address 
+Change of Nomination 
+Change of nomination: As per policy contract, policyholder may nominate any other person, to whom the money secured under the policy shall be paid in the event of death of the policyholder. If in case, you want to place request for change of nominee, you are requested to submit below mentioned requirements 
+Documents required: 
+A request letter duly signed by the policyholder, mentioning the new nominee name 
+Email from registered email id stating name of nominee and relation 
+Turnaround time is 15 calendar days from the date of receipt of complete documents by the Insurer. 
+Modified on: 30-September-2024 
+Help keep Policybazaar safe for the community by disclosing security issues to us 
+Policybazaar has always prioritised the security and integrity of its systems and is committed to the protection of customer data. If you are an information security expert, come register with us and help identify security-related issues on Policybazaar’s website/mobile application. We would appreciate you revealing it to us conscientiously. 
+We take the safety and security of customer information very seriously and our team is committed to addressing all security issues in a responsible and timely manner. 
+Click here to register for Bug Bounty Program. 
+Please register with us at [EMAIL_4] 
+For any queries please contact [EMAIL_4] 
+Policybazaar Insurance Brokers Private Limited Bug Bounty Guidelines >> 
+Note: Policybazaar shall, in its sole and absolute discretion, determine whether to modify or change the terms of this document, including, without limitation, the form, structure and terms of the document or the timing of and conditions to the consummation of the document. 
+Modified on: 15-Apr-2024 
+Introduction 
+This Fraud Detection Policy ("Policy") is framed by Policybazaar Insurance Brokers Private Limited ("the Company") as per Insurance Regulatory and Development Authority ("IRDAI") Guidelines on Insurance E-commerce issued vide circular no. IRDA/INT/GDL/ECM/055/03/2017 dated 9th March 2017 and IRDAI (Insurance Fraud Monitoring Framework) Guidelines, 2025 reference no. IRDAI/IID/GDL/MISC/112/10/2025 dated 9th October 2025 as amended from time to time. 
+Objective and Scope of the Policy 
+The objective of this Policy is to put in place effective Fraud Monitoring framework and ensuring that management is aware of its responsibilities for the detection and prevention of fraud and for establishing procedures to prevent fraud and/or detect fraud on its occurrence. This Policy shall provide guidance with respect to detection, prevention, mitigation and investigation into fraudulent activities related to E-commerce and Cyber fraud. 
+The Company has adopted this policy to ensure consistent and effective investigation, reporting and disclosure of fraud occurrences and to provide a clear guidance to the employees and others dealing with the Company, forbidding them from involvement in any fraudulent activity and the action to be taken by them when they suspect any fraudulent activity. The Company ensures that as per its code of conduct necessary due diligence is carried out while appointing employees and other sales persons. The sales persons carry the necessary qualification, training and pass the examination as per the applicable guidelines prescribed by IRDAI. 
+Applicability 
+This document applies to all employees and officers of the Company at whatever level, at every location and whatever the terms of employment, hours of work or length of service, including contractual staff and directors in the employment of the Company, as well as shareholders, service providers, consultants, vendors, contractors and subcontractors, prospective and existing customers and/or other parties with a business relationship with the Company. 
+Definition and Categories of potential Fraud 
+“Insurance Fraud” (hereinafter referred to as ‘Fraud’ ) shall mean an act or omission intended to gain advantage through dishonest or unlawful means, for a party committing the fraud or for other related parties; including but not limited to: 
+• Misappropriating funds; 
+• Deliberately misrepresenting/concealing/not disclosing one or more material facts relevant to any decision / transaction, financial or otherwise; 
+• Abusing responsibility, position of trust or a fiduciary relationship. 
+“Cyber or New Age Fraud” means any insurance fraud carried out using digital or new age technologies. 
+Categories of Frauds: 
+1. Internal Fraud: Fraud, mis-appropriation, mis-representation against the Company by its Director, Manager and / or any other officer or staff member (by whatever name called). 
+2. Third Party Frauds / External Fraud: Any fraud done by a party other than the persons connected with the Company will come under Third party fraud. 
+3. Affinity Fraud or Complex Fraud: Fraud involving collusion among one or more fraud perpetrators. 
+4. Policyholder Fraud and/or Claims Fraud: Fraud involving any person(s), in obtaining coverage or payment during the purchase, servicing, or claim of an insurance policy. 
+An illustrative list of red flag indicators and types of frauds (online / offline) is mentioned under Annexure A. 
+Fraud Management and Governance Structure 
+The Company shall constitute a Fraud Management and Governance Team (“FMGT”) to review, recommend the policies, procedures and control mechanism to identify, detect and report insurance frauds. The FMGT shall also be responsible to review the findings of the investigations done and recommend the appropriate actions there upon. The primary administration of the functions of the FMGT will rest with Principal Officer & Chief Executive Officer to carry out the same in coordination with the various departmental heads and business functions. 
+FMGT will be constituted with the following members and it will report its findings/recommendations to the Principal Officer & Chief Executive Officer: 
+• IT SPOC 
+• Legal & Compliance SPOC 
+• Business and Operations SPOC 
+For any interdepartmental support required by the FMGT, it shall have powers to invite SPOCs from other departments on a need basis. 
+The FMGT shall more specifically be responsible for the following: 
+i. Manner of detecting and identifying frauds i.e. Laying down process and procedures to identify, detect and report frauds. 
+ii. Follow-up mechanism to take appropriate actions against persons who committed frauds 
+iii. Cooperation amongst market participants to identify frauds and trying to mitigate the risk 
+iv. Building database of those committing frauds and sharing with other market participants. 
+v. Awareness among employees/policyholders to counter insurance frauds. 
+Reporting Procedure 
+If any fraud (instance of actual or suspected fraud) comes to the attention of an employee, staff member or a customer he/she must report the same to [EMAIL_1] 
+Any employee or customer can also make a protected disclosure (“whistleblower) in writing, duly signed by him, to the FMGT Committee as soon as possible but not later than 15 consecutive days after becoming aware of the same. 
+If initial enquiries by the FMGT Committee indicate that the concern has no basis, or it is not a matter for which investigation be pursued under this Policy, it may be dismissed at this stage and the decision is to be documented. Where initial enquiries indicate that further investigation is necessary, this will be carried through by the FMGT Committee or by any other person as nominated by the Committee for this purpose. The investigation would be conducted in a fair manner, as a neutral fact-finding process and without presumption of guilt. The name of the Whistle Blower would be kept confidential. 
+A Protected Disclosure may be made anonymously by writing to: 
+Fraud Management and Governance Team Policybazaar Insurance Brokers Private Limited Plot No. 119, Sector-44, Gurugram-122001, Haryana 
+If a protected disclosure is made anonymously or otherwise, the Protected Disclosure must provide as much detail and be as specific as possible with respect to the fraudulent activity as defined under this policy, including names and dates, in order to facilitate the investigation. 
+Reporting to Insurers and Law Enforcement: On a case-to-case basis, where it is reasonably believed that a fraud has been committed, the Company may report the case to the respective insurers and appropriate law enforcement authorities and assist them for proper investigation and disposal of fraud cases. 
+Monitoring and Review 
+FMGT will review the policy at least annually in line with the Company Business, Products and Process and shall align with the amendment any regulatory guidelines that may be issued from time to time, for effective deterrence, controls, prevention, detection and mitigation of frauds. Any revised version shall be submitted to the Information Security Officer along with the FMGT for its review and further recommendation to the Board of Directors for approval. 
+Annexure A 
+Red Flag Indicators 
+The various type of red flag indicators which lead to Frauds that normally are being faced by an Insurance Intermediary are classified below. The below list is indicative and not an exhaustive list. 
+a. Misrepresentation of facts in the Proposal/ Claim form or any other document. 
+b. Non-disclosure of material facts. 
+c. Wrong information pertaining to the claim. 
+d. Wrong information on the exact cause of loss/damage. 
+e. Claiming for fictitious damages/loss. 
+Indicative Areas of Fraud 
+a. Illegal hacking. 
+b. Confidential Company data being compromised due to cyber-attack/ illegal hacking/ access of Company network connection. 
+c. Bogus online activity generated in an attempt to generate illegitimate revenue. 
+d. Transactions carried out on Company website using fake/ stolen credit card or bank account details. 
+e. Compromised mail accounts/ Detection of defacement/intrusion of website. 
+f. Manipulation/stealing/sharing of Customer data & information in an unauthorized way. 
+g. Issuing fraudulent policies in the name of the insurance companies (i.e. business partners of the Company) and misrepresenting on behalf of the Company and siphoning of premium amount. 
+h. Transactions effected through fake or stolen credit card/bank accounts to carry out a transaction in the web portal of the Company. 
+i. Compromise due to phishing and malware 
+j. Misappropriation of funds. 
+k. Submitting of forged documents by customers. 
+l. Employee involvement in making fraudulent insurance policies. 
+m. Employee involvement in forging details of the customer in the proposal form, policy document, or any other document to defraud the Company. 
+n. Stealing company assets like laptops, computers, cover notes etc. 
+Please Note: The above list is only illustrative and not exhaustive. 
+Modified on: 28-Oct-2026 
+Insurer/Cedant TERMS OF BUSINESS 
+Policybazaar Insurance Brokers Private Limited, a company incorporated under the provisions of Companies Act, 2013 and registered as a Composite Broker with Insurance Regulatory and Development Authority of India (“IRDAI”) having license no. 742 and International Financial Services Centres Authority (“IFSCA”) having registered office at Plot No. 119, Sector 44, Gurgaon - 122001 and corporate office at Gift City located at Office No. SI-M-B014, Shilp Incubation Centre, Unit B, First Floor, Plot – IIT3, IIT5, Block – 11, Gift SEZ, Gift City, Gandhinagar - 382355 , India (the “we”, “us”, “our”, “Broker”) aim to provide you reinsurance solutions that protect and enhance your business. 
+To help us achieve this, it is important to understand what we do as your reinsurance broker. These terms of business (“Engagement”), set out the basis upon which we agree to provide services to you. Dealing with us in the reinsurance business constitutes your acceptance of these Terms of Business. We will solicit reinsurers to enable placement of your risk and facilitate establishment of business between you and reinsurers who meet the criteria specified by you. The provision of Services between us will be governed in accordance with the terms set forth herein. 
+1. DEFINITIONS AND INTERPRETATION 
+1.1 In this Engagement, unless the context otherwise requires or unless specifically defined elsewhere in this Engagement, the following terms shall have the meanings assigned to them hereunder: 
+"Applicable Laws" shall mean and include all applicable statutes, enactments, acts of legislature, laws, ordinances, rules, bye-laws, regulations, notifications, guidelines, policies, directions, directives, and orders of any governmental authority, tribunal, board, or court, including but not limited to the Insurance Act, 1938, the Insurance Regulatory and Development Authority Act, 1999, and the Insurance Regulatory and Development Authority of India (Insurance Brokers) Regulations, 2018, together with all applicable circulars, notifications, guidelines, and instructions issued thereunder, as amended, modified, or supplemented from time to time; shall also mean and include laws ,of the territory you are based in, applicable on this transaction. The parties will ensure that they meet the requirements under such laws. 
+"Confidential Information" shall mean and include all non-public information, whether in oral, written, or electronic form, concerning the business, operations, strategies, products, services, customers, pricing, systems, procedures, and intellectual property of either Party, including but not limited to technical data, trade secrets, know-how, research, product plans, products, services, customer lists, markets, software, developments, inventions, processes, formulas, technology, designs, drawings, engineering, hardware configuration information, marketing, finances, or other business information disclosed by either Party either directly or indirectly; 
+"Lines of Business" shall mean the following classes of insurance business: [list specific classes, e.g., "Property, Marine, Liability, etc."]. 
+"Services" shall mean and include all insurance broking services to be provided by us to you as more particularly detailed in Clause 2 of this Engagement; 
+"Territory" shall mean specify geographical territory of the Republic of India and where the Services are provided 
+
+2. OUR SERVICES 
+2.1 We will provide you with Services that maybe reasonably expected of a reinsurance broker in the normal course of activities, including the following - 
+(a) Risk Assessment and Market Analysis : We shall undertake a thorough assessment of your risk profile, insurance requirements, and reinsurance including analysing the nature, scope, and complexity of risks to be placed, evaluating historical claims data, and conducting market research to identify suitable reinsurance solutions and potential reinsurers. 
+(b) Reinsurer Selection and Negotiation : We shall identify, approach, and negotiate with reputable reinsurers, both domestic and international, who possess adequate financial strength, expertise, and capacity to underwrite your risks. We shall utilize its market knowledge and relationships to secure optimal terms, conditions, and pricing for the reinsurance placements. 
+(c) Documentation and Placement Services : We shall facilitate the preparation, review, and execution of all necessary documentation pertaining to the reinsurance placements, including but not limited to placement slips, cover notes, treaties, facultative certificates, and other contractual documents. We shall ensure that all documentation accurately reflects the agreed terms and conditions and complies with applicable regulatory requirements. 
+(d) Claims Assistance and Support : We shall provide comprehensive assistance in the processing, presentation, negotiation, and settlement of reinsurance claims. 
+(e) Market Intelligence and Advisory Services : We shall provide regular updates on market trends, pricing movements, capacity availability, and regulatory developments affecting the reinsurance sector. We shall also provide technical advice and recommendations on structuring reinsurance programs, risk mitigation strategies, and portfolio optimization. 
+(f) Record Maintenance and Reporting : We shall maintain complete and accurate records of all reinsurance placements, correspondence, claims, and other relevant documentation in accordance with regulatory requirements. We shall provide periodic reports you regarding the status of placements, claims, and other matters as reasonably requested. 
+(g) Territorial Scope : We shall provide the Services within the Territory as defined hereunder. 
+(h) Lines of Business : The Services shall be limited to the Lines of Business specified hereunder. We shall not place any business outside these specified classes without your prior written consent. 
+
+3. OBLIGATIONS, REPRESENTATION AND WARRANTIES 
+Broker 
+3.1 Professional Standards and Compliance : We hereby represent, warrant, and undertake that we shall perform the Services with the highest degree of professional skill, care, and diligence in accordance with industry best practices and standards. We shall at all times comply with all Applicable Laws, including but not limited to the regulations, guidelines, and circulars issued by IRDAI or any other regulator from time to time, if applicable. 
+3.2 Professional Indemnity Insurance : We shall maintain, a valid and adequate professional indemnity insurance policy as prescribed under the IRDAI (Insurance Brokers) Regulations, 2018, with a reputable insurer and for such amount as required under the Applicable Laws. We shall provide evidence of such insurance coverage to you upon request. 
+3.3 Disclosure Obligations : We shall promptly and fully disclose to you all material facts, information, and circumstances within our knowledge that may affect the placement of risks or your interests. Similarly, we shall communicate all material information received from you to potential reinsurers to enable them to make informed underwriting decisions. We warrants that all information provided shall be accurate, complete, and not misleading. 
+3.4 Confidentiality and Data Protection : We shall implement and maintain appropriate technical and organizational measures to protect the confidentiality, integrity, and security of all information received from you. We shall ensure compliance with all applicable data protection and privacy laws and shall not disclose any Confidential Information except as permitted under this Agreement or as required by law or regulatory authorities. 
+3.5 Conflict Management : We shall maintain appropriate systems and procedures to identify, prevent, and manage any actual or potential conflicts of interest that may arise in the course of providing the Services. We shall promptly disclose to you any circumstances that may give rise to a conflict of interest and shall take appropriate measures to ensure that your interests are not prejudiced. 
+3.6 Service Level Standards and Performance Metrics: We shall adhere to the service standards as may be mutually agreed between the Parties in writing. 
+3.7 Record Maintenance And Retention - We shall maintain proper records and reports of our activities under in a manner as mutually agreed upon by the parties and in a manner prescribed by IRDAI. 
+3.8 Business Continuity And Disaster Recovery - We shall have an established a business continuity / disaster recovery framework that addresses the preparations which are necessary to identify the impact of potential losses arising from an emergency or a disaster, the data and functional recovery strategy, back-up sites and alternate communication networks and to administer a comprehensive testing and maintenance program. 
+3.9Authority And Limitations: 
+3.9.1 We are hereby authorized to undertake the following activities: 
+(a) Negotiate terms and conditions with reinsurers on your behalf, provided always that such negotiations shall be conducted strictly in accordance with the guidelines and instructions furnished by you from time to time; 
+(b) Collect and transmit information between you and reinsurers or other market participants, provided that such information shall be transmitted accurately and without material modification; 
+(c) Collect premiums as specifically authorized by you in writing, whereby all such premiums shall be maintained in a segregated Insurance Bank account and remitted to the appropriate parties within such timeframes as may be specified in the written authorization. 
+(d) Collect claims money in the segregated Insurance Bank account for remitting the same to the reinsurers/insurers. 
+(e) We shall act as a Trustee of the insurance money that we are required to handle in order to discharge our functions. 
+(f) We shall ensure that no payment whatsoever is made from the Insurance Bank account for any other purpose. 
+(g) We shall only remove from the segregated Insurance Bank account remuneration or fees earned which may be transferred to any other account. 
+(h) We shall ensure that monies held in Insurance Bank account shall not be held in Fixed Deposit or invested in any instrument by us. 
+(i) We shall ensure that any interest earned on the balances of Insurance Bank account is for the benefit of you or reinsurer. 
+
+Notwithstanding anything contained herein to the contrary, we are expressly prohibited from: 
+(a) Binding coverage or accepting any risks on your behalf without first obtaining specific written approval from your authorized representatives; 
+
+(b) Modifying, altering, or amending any policy terms, conditions, or pricing without having first obtained explicit written authorization from you; 
+
+(c) Settling, compromising, or committing to you any claims settlement without prior written approval; 
+
+(d) Making any representations or warranties on your behalf beyond those expressly contained in official policy documentation. 
+
+3.9.2 Any arrangements that deviate from standard market practice or your standard operating procedures shall require explicit written approval from your authorized representatives prior to implementation. We shall maintain detailed records of all such non-standard arrangements and the corresponding approvals. 
+Insurer 
+3.9.3 Information Disclosure : You hereby represent, warrant, and undertake to provide accurate, complete, and up-to-date information to us regarding its risks, requirements, historical claims experience, and any other relevant matters that may affect the placement of risks. You acknowledge that the effectiveness of the Services depends on the accuracy and completeness of the information provided. 
+3.9.4 Financial Obligations : You shall promptly pay all agreed premiums, fees, and other charges in accordance with the payment terms specified for each placement. You acknowledge that failure to make timely payments may result in cancellation of coverage or other adverse consequences. All payments shall be made in the currency and manner specified in the relevant documentation. You shall ensure to provide necessary documentation as may be required. 
+3.9.5 Material Changes : You shall promptly notify us in writing of any material changes in your business, operations, risk profile, or other circumstances that may affect the placed risks or require modifications to existing placements. Such notification shall include sufficient detail to enable us to assess the impact of the changes and recommend appropriate adjustments. 
+3.9.6 Cooperation and Support : You shall provide all necessary assistance, information, and documentation required by us to perform the Services effectively. This includes but is not limited to facilitating communications with reinsurers, providing access to relevant personnel and records, and cooperating in claims investigation and settlement processes. 
+You shall ensure due disclosure of the following – 
+
+any regulatory actions or penalties imposed against you, including your group companies and associates, by regulatory Bodies in last 5 years. 
+
+any penalties imposed by any regulatory body on any of your directors, shareholders, Beneficial Owners and /or Key Managerial persons in last 5 years. 
+
+if any of your directors, shareholders or beneficiaries or key managerial person (including your relatives) of your Company/group company/associates are Politically Exposed Person, PEP? 
+
+You shall ensure that employees of your organization are trained on compliance policies and specify the procedures of the same. 
+
+You shall ensure adherence to all applicable insurance regulations and compliance to all tax laws and other relevant laws of the country. 
+
+You shall have adequate reinsurance arrangements in place to cover potential losses. 
+
+You shall have adequate data security measures in place for maintenance of strict confidentiality and security of data shared by us. 
+
+You shall ensure commitment to fair and transparent business practices and adherence to high ethical standards. 
+
+You shall promptly notify us of any regulatory changes or actions that could affect our operations. 
+
+You shall ensure that there are no conflicts of interest exist or will exist that could compromise our interests. 
+
+You shall have regulatory and legal policies designed to ensure compliance with Anti-Money Laundering and Counter-Terrorist Financing exists at country Level. 
+
+Your confirm that the country of your business operations follows the laid down principals and regulations by Financial Action Task Force (FATF) 
+
+Premium Payment 
+
+(i) We acknowledge and agree that all premiums shall be paid in full within thirty (30) calendar days of the inception date of the policy or endorsement, or as otherwise specified in the relevant policy documentation. 
+(ii) For instalment payments, each instalment shall be paid by its respective due date as specified in the payment schedule. All payments shall be made in cleared funds in the invoiced currency through approved banking channels. 
+(iii) Cover shall automatically terminate without notice if the premium is not paid within the specified timeframe. Such termination shall be effective: 
+(iv) From inception in case of non-payment of the initial premium; 
+(v) From the due date of the unpaid instalment for instalment payments. 
+(vi) No claims shall be payable under the policy if any premium payment is outstanding beyond the warranty period, regardless of whether a claim occurred before the payment due date. 
+(vii) We shall: 
+Use best efforts to collect premiums within the warranty period; 
+
+Send written reminders to you at least fourteen (14) days before the payment deadline; 
+
+Immediately notify you of any payment difficulties or delays; 
+
+Hold all collected premiums in a segregated trust account; 
+
+REMUNERATION AND PAYMENT TERMS 
+
+Brokerage Commission : In consideration of the Services provided hereunder, we shall be entitled to receive brokerage commission as per applicable laws in accordance with the agreed terms on a timely basis. 
+
+Payment Mechanism : Unless otherwise agreed in writing, commission shall be paid by the reinsurer in accordance with established market practice and shall be deducted from the premium payable to the reinsurer. The Parties acknowledge that this arrangement is standard industry practice and does not create any conflict of interest or compromise our obligations to act in your best interests. 
+
+FEMA Compliance : Any premium, commissions, claims and all cross-border payments under this Agreement shall be made in strict compliance with the Foreign Exchange Management Act, 1999 ("FEMA") and all rules, regulations, notifications, directions, and circulars issued thereunder, including but not limited to: 
+
+Foreign Exchange Management (Insurance) Regulations, 2015; 
+
+Foreign Exchange Management (Remittance of Assets) Regulations, 2016; 
+
+Foreign Exchange Management (Current Account Transactions) Rules, 2000; 
+
+Applicable RBI/IRDAI guidelines on overseas reinsurance transactions. 
+
+Payment Requirements : For all cross-border payments: 
+
+The Parties shall ensure that all necessary approvals, permissions, and authorizations required under FEMA have been obtained prior to making or receiving any foreign exchange payments; 
+
+All remittances shall be made through authorized banking channels using prescribed banking instruments and documentation; 
+
+The Parties shall maintain proper records and documentation evidencing the purpose and nature of all foreign exchange transactions as required under FEMA; 
+
+All foreign exchange transactions shall be reported to the Reserve Bank of India through authorized dealer banks in the prescribed manner and within stipulated timeframes; 
+
+The Parties shall comply with all applicable know-your-customer (KYC) and anti-money laundering requirements for international financial transactions. 
+
+All parties will ensure compliance to necessary reporting under FEMA. In case of any non-compliance under the FEMA Guidelines parties will indemnify the others in case of loss or penalty or any other issues raised due to such non-compliances. 
+
+Additional Services : In the event we provide any additional services beyond the scope specified in Clause 2, the parties shall agree in writing on the fees payable for such services prior to their commencement. Such fees shall be reasonable and commensurate with the nature and extent of the additional services provided. Any cross-border payment for such additional services shall comply with the FEMA requirements specified in Clauses 5.3 and 5.4. 
+
+Taxes and Expenses : All amounts payable under this Agreement are exclusive of applicable taxes, including but not limited to goods and services tax (GST), which shall be charged additionally as per prevailing rates. Each party shall bear its own costs and expenses incurred in connection with the negotiation, preparation, and execution of this Agreement. 
+
+Exchange Rate : For any payments made in foreign currency, the exchange rate applicable shall be the rate prevailing on the date of transaction as per the Reserve Bank of India reference rate or as specified by the authorized dealer bank handling the transaction. 
+
+Withholding Tax : All payments under this Engagement shall be subject to applicable withholding taxes under the Income Tax Act, 1961, and relevant Double Taxation Avoidance Agreements (DTAAs) or as per the laws of the country. The Party making the payment shall provide appropriate documentation evidencing the deduction and payment of such withholding taxes. 
+
+TERM AND TERMINATION 
+
+5.1 Term : This Engagement shall be effective from the date you start to avail our Services and shall remain valid unless and until terminated in accordance with the provisions hereof. Either party may terminate this Engagement by giving not less than ninety (90) days' prior written notice to the other party. 
+5.2 Immediate Termination : Notwithstanding Clause 6.1, either party shall have the right to terminate this Engagement immediately upon written notice to the other party in any of the following circumstances: 
+Material Breach : If the other party commits a material breach of any of its obligations under this Engagement and fails to remedy such breach (if capable of remedy) within thirty (30) days of receiving written notice requiring it to do so; 
+
+Insolvency Events : If the other party becomes insolvent, is unable to pay its debts as they fall due, enters into liquidation or administration, makes any arrangement or composition with its creditors, or suffers any similar event under the laws of any jurisdiction; 
+
+(c) Regulatory Non-Compliance : If the other party's registration, license, or authorization required to perform its obligations under this Agreement is suspended, revoked, or cancelled by any regulatory authority. 
+5.3 Consequences of Termination : Upon termination of this Engagement: 
+We shall complete all pending transactions and facilitate an orderly transition of the Services to a successor broker or you, as directed; 
+
+Each party shall return or destroy all Confidential Information of the other party in its possession or control; 
+
+We shall be entitled to receive all accrued but unpaid commissions and fees for Services rendered up to the date of termination; 
+
+All rights and obligations of the Parties that have accrued prior to termination shall remain unaffected. 
+
+INDEMNIFICATION AND LIABILITY 
+
+Mutual Indemnification : Each Party (the "Indemnifying Party") hereby agrees to indemnify, defend, and hold harmless the other Party, its directors, officers, employees, and agents (collectively, the "Indemnified Parties") from and against any and all losses, damages, liabilities, claims, actions, judgments, settlements, interest, awards, penalties, fines, costs, or expenses of whatever kind, including reasonable attorneys' fees and the cost of enforcing any right to indemnification hereunder (collectively, "Losses") arising out of or resulting from: 
+
+any breach or non-fulfillment of any representation, warranty, covenant, agreement, or obligation under this Engagement by the Indemnifying Party or its personnel; 
+
+any negligent, willful misconduct, or fraudulent act or omission of the Indemnifying Party or its personnel in connection with the performance of its obligations under this Engagement; 
+
+any violation of Applicable Laws by the Indemnifying Party or its personnel. 
+
+Indemnification Procedures : The Indemnified Party shall promptly notify the Indemnifying Party in writing of any claim or proceeding in respect of which indemnification is sought, provided that the failure to give such notice shall not relieve the Indemnifying Party of its indemnification obligations except to the extent that the Indemnifying Party is materially prejudiced thereby. The Indemnifying Party shall have the right to control the defense and settlement of any such claim, provided that no settlement involving any admission of liability or obligation on the part of the Indemnified Party shall be made without the Indemnified Party's prior written consent. 
+
+Limitation of Liability : Notwithstanding anything to the contrary contained herein, neither Party shall be liable to the other Party for any indirect, incidental, consequential, special, or punitive damages arising out of or in connection with this Engagement, whether based on breach of contract, tort (including negligence), or any other legal theory, even if advised of the possibility of such damages. The aggregate liability of either Party under this Agreement shall not exceed the total amount of brokerage commission received or payable under this Engagement in the twelve (12) months immediately preceding the event giving rise to the claim. 
+
+CONFIDENTIALITY AND DATA PROTECTION 
+
+Confidentiality Obligations: Each Party acknowledges that in the course of performing this Engagement, it may have access to Confidential Information of the other Party. Each Party agrees to: 
+
+maintain the strictest confidentiality of all Confidential Information; 
+
+use Confidential Information solely for the purposes of performing its obligations under this Engagement; 
+
+restrict access to Confidential Information to those of its personnel who have a need to know such information and are bound by confidentiality obligations no less restrictive than those contained herein; 
+
+implement appropriate technical and organizational measures to protect Confidential Information against unauthorized access, use, disclosure, or loss; 
+
+Promptly notify the other Party of any unauthorized access, use, or disclosure of Confidential Information. 
+
+Parties will ensure compliance to domestic as well as respective country’s laws related to data protection. 
+
+Permitted Disclosures : The confidentiality obligations under Clause 8.1 shall not apply to information that: 
+
+is or becomes generally available to the public through no fault of the receiving Party; 
+
+was in the receiving Party's possession prior to its disclosure by the disclosing Party, as evidenced by written records; 
+
+is independently developed by the receiving Party without use of or reference to the disclosing Party's Confidential Information; 
+
+is required to be disclosed by law, regulation, or order of a governmental authority, provided that the receiving Party gives the disclosing Party prompt written notice and an opportunity to seek a protective order or other appropriate relief. 
+
+Data Protection : Each Party shall comply with all applicable data protection and privacy laws in relation to the processing of personal data as a part of performance of services under this Agreement. 
+
+COMPLIANCE WITH LAWS 
+
+Regulatory Compliance : Each Party shall, at its own expense, comply with all Applicable Laws in the performance of its obligations under this Engagement, including but not limited to: 
+
+all regulations, guidelines, and circulars issued by IRDAI from time to time; 
+
+all applicable anti-money laundering laws and regulations; 
+
+all applicable data protection and privacy laws; 
+
+all applicable anti-bribery and anti-corruption laws. 
+
+Licenses and Permits : Each Party shall obtain and maintain all licenses, permits, registrations, and approvals required to perform its obligations under this Engagement. Each Party shall promptly notify the other Party of any suspension, revocation, or material modification of any such license, permit, registration, or approval. 
+
+Anti-Corruption and Anti-Bribery Laws : Each Party warrants that it has not and shall not, directly or indirectly, offer, promise, give, accept, or agree to receive any payment, gift, or other advantage that would violate any applicable anti-corruption laws. Each Party shall maintain adequate procedures to prevent bribery and corruption by its personnel and representatives. The other Party shall provide necessary cooperation and support to us to ensure necessary due diligence requirements as per the provisions of Applicable Laws. 
+
+DISPUTE RESOLUTION 
+
+Amicable Resolution : The Parties shall use their best efforts to amicably resolve any dispute, controversy, or claim arising out of or in connection with this Agreement through good faith negotiations between senior executives of the Parties who have authority to settle the dispute. 
+
+Arbitration : If any dispute is not resolved through negotiations within thirty (30) days of the dispute being referred to the senior executives, either Party may refer the dispute to arbitration under the Arbitration and Conciliation Act, 1996. The arbitration shall be conducted by a sole arbitrator mutually appointed by the Parties. If the Parties fail to agree on the appointment of the arbitrator within fifteen (15) days, the arbitrator shall be appointed in accordance with the provisions of the Arbitration and Conciliation Act, 1996. 
+
+Arbitration Proceedings : The arbitration proceedings shall be conducted in the English language and shall be held in Gurugram (Haryana), India. The arbitrator shall decide the dispute in accordance with the substantive laws of India. The award of the arbitrator shall be final and binding on the Parties and shall be enforceable in any court of competent jurisdiction. 
+
+GOVERNING LAW AND JURISDICTION 
+
+Governing Law : This Engagement shall be governed by and construed in accordance with the laws of India, without giving effect to any choice or conflict of law provision or rule. 
+
+Jurisdiction : Subject to the arbitration provisions in Clause 10, the courts at Gurugram (Haryana), India shall have exclusive jurisdiction to entertain any suit, action, or proceeding arising out of or relating to this Engagement. 
+
+MISCELLANEOUS 
+
+Assignment : Neither Party may assign, transfer, or delegate any of its rights or obligations under this Engagement without the prior written consent of the other Party, which consent shall not be unreasonably withheld or delayed. Any attempted assignment in violation of this clause shall be null and void. 
+
+Amendments : No modification, amendment, or waiver of any provision of this Agreement shall be effective unless in writing and signed by both Parties. 
+
+Severability : If any provision of this Engagement is held invalid, illegal, or unenforceable, the validity, legality, and enforceability of the remaining provisions shall not in any way be affected or impaired thereby. The Parties shall replace such invalid, illegal, or unenforceable provision with a valid, legal, and enforceable provision that most closely approximates the original intent of the Parties. 
+
+Entire Engagement: This Engagement, together with any schedules and exhibits hereto, constitutes the entire agreement between the Parties with respect to the subject matter hereof and supersedes all prior and contemporaneous agreements, understandings, negotiations, and discussions, whether oral or written. 
+
+Force Majeure : Neither Party shall be liable for any failure or delay in performing its obligations under this Engagement to the extent such failure or delay is caused by circumstances beyond its reasonable control, including but not limited to acts of God, war, civil unrest, terrorist acts, government actions, or natural disasters. 
+
+Notices : All notices, requests, consents, claims, demands, waivers, and other communications under this Engagement shall be in writing and shall be deemed to have been given: (a) when delivered by hand; (b) when received by the addressee if sent by a nationally recognized overnight courier; or (c) on the third day after the date mailed, by certified or registered mail, return receipt requested, postage prepaid. 
+
+The Services that we will provide to you will be governed by the terms and conditions as stated hereinabove. These terms and conditions are binding upon your dealing with us for reinsurance business subject to any written agreement if executed between you and us. 
+Last Update on: 16 May 2025 
+Reinsurer TERMS OF BUSINESS AGREEMENT 
+Policybazaar Insurance Brokers Private Limited, a company incorporated under the provisions of Companies Act, 2013 and registered as a Composite Broker with Insurance Regulatory and Development Authority of India (“IRDAI”) having license no. 742 and International Financial Services Centres Authority (“IFSCA”) having registered office at Plot No. 119, Sector 44, Gurgaon - 122001 and corporate office at Gift City located at Office No. SI-M-B014, Shilp Incubation Centre, Unit B, First Floor, Plot – IIT3, IIT5, Block – 11, Gift SEZ, Gift City, Gandhinagar - 382355 , India (the “we”, “us”, “our”, “Broker”) aim to provide you reinsurance solutions that protect and enhance your business. 
+These terms of business (“Agreement”), set out the basis upon which we agree to provide services to you. Dealing with us in the reinsurance business constitutes your acceptance of these Terms of Business. We will contact you on behalf of our clients, and if you meet their specified requirements, we will facilitate a connection between you and the client. The provision of Services between us will be governed in accordance with the terms set forth herein. 
+1. Definitions 
+1.1 AML Requirements: Any applicable anti-money laundering and counter-terrorism finance legislation or regulation and the terms of any guidance issued by any industry bodies of which a Party may be a member from time to time. 
+1.2 Applicable Laws: shall mean and include all applicable statutes, enactments, acts of legislature, laws, ordinances, rules, bye-laws, regulations, notifications, guidelines, policies, directions, directives, and orders of any governmental authority, tribunal, board, or court, including but not limited to the Insurance Act, 1938, the Insurance Regulatory and Development Authority Act, 1999, and the Insurance Regulatory and Development Authority of India (Insurance Brokers) Regulations, 2018, together with all applicable circulars, notifications, guidelines, and instructions issued thereunder, as amended, modified, or supplemented from time to time; shall also mean and include laws ,of the territory you are based in, applicable on this transaction. The parties will ensure that they meet the requirements under such laws. 
+1.3 Client : our client or potential client who has nominated us to provide them with advice and/or for whom we act as agent. 
+1.4 Commission : any commission payable to us agreed between the Parties from time to time. 
+1.5 Confidential Information : shall mean and include all non-public information, whether in oral, written, or electronic form, concerning the business, operations, strategies, products, services, customers, pricing, systems, procedures, and intellectual property of either Party, including but not limited to technical data, trade secrets, know-how, research, product plans, products, services, customer lists, markets, software, developments, inventions, processes, formulas, technology, designs, drawings, engineering, hardware configuration information, marketing, finances, or other business information disclosed by either Party either directly or indirectly; 
+1.6 Lines of Business: shall mean the following classes of insurance business: [list specific classes, e.g., "Property, Marine, Liability, etc."]. 
+1.7 Net Premium : the Premium less any Commission. 
+1.8 Premium : all premiums payable in respect of any reinsurance policy subject to this Agreement. 
+1.9 Records : anything on which any information of any description in respect of Reinsurance Business is recorded. 
+1.10 Reinsurance Business : any reinsurance business which is transacted between both the parties, or where there continue to be obligations owed by the Reinsurer to the Reinsured or vice versa during the period of this Agreement. For the avoidance of doubt Reinsurance Business does not include any outwards reinsurance business placed by us as your agent.. 
+1.11 Reinsured : any party (not being either party to this Agreement) entering into a contract of reinsurance which is subject to this Agreement. 
+
+1.13 Services : shall mean and include all insurance broking services to be provided by us to you as more particularly detailed in Clause 2 of this Agreement; 
+1.14 Slip: Any document held in whatever form which is or is to form the basis of either a contract for insurance or contract of insurance. A Slip may incorporate details of administrative arrangements pertinent to the processing of the contract for or of insurance. 
+1.15 Territory : shall mean specify geographical territory of the Republic of India and where the Services are provided; 
+2. Scope of Services 
+2.1 The purpose of this Agreement is solely to set out the rights and obligations of the parties only in respect of the matters specifically addressed in the Agreement. To the extent that any matters relating to the relationship between the parties are not expressly addressed in this Agreement, they remain unaffected and unaltered by this Agreement. This Agreement shall not override the terms of any underlying contract for or of Reinsurance Business, nor shall it override the terms of any more specific agreement between the parties. 
+2.2 Nothing in this Agreement overrides Broker’s duty to place the interests of its Clients above all other considerations, nor shall this Agreement override any legal or regulatory requirements (whether obligatory or advisory) which may apply to us, you, or the conduct of any Reinsurance Business. 
+2.3 Subject to clause 2.5 below, the parties agree that the terms herein shall apply to the conduct of any Reinsurance Business transacted or effected between the parties on or since the day you avail our Services. 
+2.4 Each proposal for Reinsurance Business, renewal of existing Reinsurance Business or continuation of cover in respect of any existing Reinsurance Business will be accepted or declined by you at your sole discretion. We are under no obligation to offer any proposal for Reinsurance Business or renewal of any existing Reinsurance Business to you. 
+2.5 Prior to or at the time of placement of any Reinsurance Business (or as otherwise agreed separately in writing between the Parties), the Parties may agree provisions relating to the conduct of that Reinsurance Business. These provisions may include (but are not limited to) roles and responsibilities relating to administration of the Reinsurance Business and the handling of claims and processes by which amendments to the risk may be agreed, and so forth. This Agreement shall be subject to any provisions so agreed and does not seek to address such provisions. 
+2.6 Nothing in this Agreement shall be construed as creating a partnership or joint venture of any kind between the Parties or as appointing either Party as agent of the other Party for any purpose and neither Party shall have the authority to bind the other Party or to contract in its name for any purpose unless separately agreed in writing. 
+2.7 You shall maintain Records of all the insurance policies solicited through us, the details of the policyholder and the premium payable under such policies and the information pertaining to our remuneration or compensation. 
+2.8 You shall furnish such records or information as required by IRDAI in relation to this Agreement as and when required. 
+2.9 You shall be responsible for underwriting of the risk as well as claim settlement process. 
+2.10 You hereby represent, warrant and undertake to provide accurate, complete and up-to-date information to us Broker regarding your risks, requirements, historical claims experience and any other relevant matters that may affect the placement of risks. You acknowledge that the effectiveness of the Services depends on the accuracy and completeness of the information provided. 
+2.11 You shall promptly notify us in writing of any material changes in your business, operations, risk profile, or other circumstances that may affect the placed risks or require modification to existing placements. Such notification shall include sufficient detail to enable us to assess the impact of the changes and recommend appropriate adjustments. 
+2.12 You shall provide all necessary assistance, information and documentation required by us to perform the Services effectively. This includes but is not limited to facilitating communications with insurers, providing access to relevant personnel and records, and cooperating in claims investigations and settlement process. 
+2.13 You shall ensure due disclosure of the following – 
+any regulatory actions or penalties imposed against you, including your group companies and associates, by regulatory Bodies in last 5 years. 
+
+any penalties imposed by any regulatory body on any of your directors, shareholders, Beneficial Owners and /or Key Managerial persons in last 5 years. 
+
+if any of your directors, shareholders or beneficiaries or key managerial person (including your relatives) of your Company/group company/associates are Politically Exposed Person, PEP. 
+
+2.14 You shall ensure that employees of your organization are trained on compliance policies and specify the procedures of the same. 
+2.15 You shall ensure adherence to all applicable insurance regulations and compliance to all tax laws and other relevant laws of the country. 
+2.16 You shall have adequate reinsurance arrangements in place to cover potential losses. 
+2.17 You shall have adequate data security measures in place for maintenance of strict confidentiality and security of data shared by us. 
+2.18 You shall ensure commitment to fair and transparent business practices and adherence to high ethical standards. 
+2.19 You shall promptly notify us of any regulatory changes or actions that could affect our operations. 
+2.20 You shall ensure that there are no conflicts of interest exist or will exist that could compromise our interests. 
+2.21 You shall have regulatory and legal policies designed to ensure compliance with Anti-Money Laundering and Counter-Terrorist Financing exists at country Level. 
+2.22 You confirm that the country of your business operations follows the laid down principals and regulations by Financial Action Task Force (FATF) 
+3. Regulatory Status 
+3.1 We warrant that we are authorized by the Insurance Regulatory and Development Authority of India (“IRDAI”) and/ International Financial Services Centres Authority (“IFSCA”) to undertake Insurance Intermediation and Insurance Management activities from the day you avail our Services. 
+You warrant that you are authorized to conduct reinsurance business activities from the day you avail our Services. 
+3.2 We shall inform you immediately in writing in accordance with the provisions of this Agreement if at any time during the period of this Agreement: 
+3.2.1 IRDAI suspends or withdraws our authorisation. 
+3.2.2 We otherwise cease to be authorized by or to have appropriate permissions from the IRDAI to undertake any activities in relation to any Reinsurance Business subject to this Agreement; or 
+3.2.3 We become insolvent. 
+3.3 You shall inform us immediately in writing in accordance with the provisions of this Agreement if at any time during the period of this Agreement: 
+3.3.1 the [Name of Authority] suspends or withdraws the your authorization; or 
+3.3.2 you otherwise cease to be authorized by or have the appropriate permissions from the [Name of Authority] to undertake any activities in relation to any Reinsurance Business subject to this Agreement. 
+3.2.3 You become insolvent 
+4. Authority 
+4.1 This Agreement sets out the basis on which you will accept Reinsurance Business from us. 
+4.2 Subject to clause 4.3, nothing in this Agreement shall grant us authority to accept, amend, or vary Reinsurance Business, settle, negotiate or compromise claims, alter any document or policy, and/or commit you in any way. 
+4.3 Nothing in this Agreement shall affect our implied authority to “sign down” your participation on any reinsurance policy where cover is placed in excess of one hundred percent (100%) of order in accordance with market practice. 
+4.4 Neither Party shall advertise on behalf of the other, nor shall either Party use the other’s name, trade names, trademarks or logos or data or any part thereof in advertising without the other’s prior written consent. Neither Party shall communicate any non-exempt financial promotions in respect of the other and the other’s business unless it is authorised to do so or unless the other Party has given its consent. 
+5. Remuneration 
+5.1 The Parties will agree whether and, if so, how much Commission is payable to us by you which shall be communicated between the Parties from time to time in the relevant documentation. We may deduct the Commission upon receipt of the Premium. 
+6. Premium and Claims 
+6.1 Where we hold: - 
+Premium due to be paid to you. 
+
+return Premium due to be paid to our Client; or 
+
+Claims monies due to be paid to our Client. 
+
+We shall hold such monies as the agent of our Client. 
+We have no authority under this Agreement to permit any third party, sub-agent or appointed representative to receive, hold or pay any money on your behalf without your consent. 
+6.2 We shall use reasonable endeavours to collect the Premium (including any applicable taxes). Upon receipt of Premium (including any applicable taxes), and after deducting any Commission, we shall reasonably promptly (within the context of any agreed credit period) pay the Net Premium (including any applicable taxes) to you. 
+6.3 We shall not be responsible for the payment of the Net Premium to you where we are not in receipt of the Premium from the Client. 
+6.4 We will notify you immediately in the event that any Client has failed to pay the Premium (or, as the case may be, any provisional Premium) within the applicable credit period (in respect of Premium due on issue or renewal of the relevant reinsurance policy) or when otherwise due (in respect of any instalment, adjustment or additional Premium due after any applicable credit period). 
+6.5 In the event that we receive the Premium after the time permitted for the Client to pay the Premium and provided the relevant contract of reinsurance has not been validly cancelled, we shall pay the Net Premium to you as soon as reasonably possible. 
+6.6 We will notify you within such time as may be agreed between the Parties, that our Client has failed to pay the premium (or, as the case may be, any provisional premium). 
+6.7 In the event of the cancellation or avoidance of a contract of reinsurance, where you are obliged by law, regulation, or the terms of the contract of reinsurance to repay gross premiums in respect of such contract of reinsurance, we agree to repay the relevant Commission (which shall not for the purpose of this clause include fees paid by our Client). Such repayment shall, in the case of cancellation, be only in respect of Commission received by us which is attributable to that part of the premium repaid. Unless otherwise obliged to by law, regulation or terms of the contract of insurance, you shall refund premiums net of Commission. 
+6.8 The parties shall ensure that all necessary approvals, permissions, and authorizations required under FEMA have been obtained prior to making or receiving any foreign exchange payment. 
+6.9 The parties shall ensure that all remittances shall be made through authorized banking channels using prescribed banking instruments and documentation. 
+6.10 The parties will ensure compliance to necessary reporting under FEMA. Any premium, commissions, claims and all cross-border payments under this Agreement shall be made in strict compliance with the Foreign Exchange Management Act, 1999 (“FEMA”) and all rules, regulations, notifications, directions, and circulars issued thereunder, including but not limited to: 
+Foreign Exchange Management (Insurance) Regulations, 2015; 
+
+Foreign Exchange Management (Remittance of Assets) Regulations, 2016; 
+
+Foreign Exchange Management (Current Account Transactions) Rules, 2000; 
+
+Applicable RBI/IRDAI guidelines on overseas reinsurance transactions 
+
+In case of any non-compliance under the FEMA Guidelines the defaulting Party will indemnify the other Party in case of loss or penalty or any issues raised due to such non- compliances. 
+6.11 The parties shall maintain proper records and documentation evidencing the purpose and nature of all foreign exchange transactions shall be reported to Reserve Bank of India through authorized dealer banks in the prescribed manner and within the stipulated timeframes; 
+6.12 Theparties shall comply with all applicable know-your-customer (KYC) and anti-money laundering requirements for international financial transactions. 
+6.13 Parties shall cooperate with each other for ensuring the timelines of the applicable laws. 
+7. Taxes 
+7.1 All amounts due under this Agreement shall be excluding any applicable indirect taxes including but not limited Central Goods and Services Tax, State Goods and Services Tax, Integrated Goods and Services Tax and Union Territory Goods and Service Tax. Such amounts if applicable shall be charged additionally to you and you shall be required to pay such amounts. All other taxes, applicable if any, shall be deducted from the amounts payable by you under this Agreement and you shall provide a certificate for all such deductions within the timeline provided in accordance with the applicable Laws and regulations. 
+Except where required by law or regulatory authority or by the terms of this Agreement, the parties agree that we will not act as guarantor to you with regard to the payment of any taxes relating to any Reinsurance Business, the obligation to account for any applicable taxes remaining your sole responsibility. 
+8. Compliance 
+8.1 Each party will comply with their respective legal, licensing and regulatory requirements applicable to the production of documentation relating to any Reinsurance Business and to the production, placing, claims handling and premium and claims accounting of any Reinsurance Business which we place with you. 
+Each party shall pay due regard to, and cooperate in respect of the observance of, any applicable international economic or financial sanctions which bind the parties and the customer. Notwithstanding this, each party is solely responsible for ensuring its own compliance with such legislation. 
+
+Neither party shall be involved in the offering, promising or giving of any financial or other advantage to any person in breach of any law against bribery. The parties shall insofar as required to do so, and whether or not either party is an associated person of the other for the purposes of the applicable laws relating to bribery, maintain on an ongoing basis its own adequate anti-corruption/bribery policies. 
+
+The parties undertake to inform each other of any suspicion or should they become aware that the insured is engaged in money laundering or any other form of criminal conduct. 
+
+9. Data Protection 
+9.1 Parties shall comply with all applicable obligations imposed by or made under requirements of the applicable Data Protection Law (the “ DPL ”) together with any regulations and orders made thereunder and any applicable codes of practice or equivalent legislation in the jurisdiction in which it carries on business. 
+Without prejudice to the generality of clause 9.1, where either party (the “ Disclosing Party ”) disclose Personal Data (as defined in the DPL) to the other party in connection with the operation of this Agreement, the disclosing party will ensure that it obtains all necessary consents so that the Personal Data it provides to the recipient can be lawfully used or disclosed by the recipient in the manner and for the purposes anticipated by this Agreement. 
+
+The parties shall take reasonable care to establish and maintain appropriate technical and organizational measures against unauthorized or unlawful processing of personal data and against accidental loss or destruction of, or damage to, personal data. 
+
+The parties shall ensure compliance to domestic as well as respective country’s laws related to data protection. 
+
+10. Term and Termination 
+10.1 The Agreement shall be effective from the date you start to avail our Services and shall remain valid until terminated in accordance with the terms of this Agreement. 
+10. 2 This Agreement shall terminate: 
+10.2.1 by one party giving Ninety (90) days’ prior written notice of termination to the other. 
+10.2.2 immediately, without notice, should either party become the subject of a voluntary or involuntary scheme of arrangement or liquidation proceedings (save for the purposes of amalgamation or solvent re-organisation) or become the subject of an action in bankruptcy or make or propose any composition with its creditors or otherwise acknowledge its insolvency. 
+10.2.3 immediately, without notice, should either party have any authority or permission granted to it by the respective Authority or other applicable regulator withdrawn or altered in such a manner as to prohibit or materially restrict the relevant party’s ability to conduct regulated insurance activities. 
+10.3 Following termination: 
+10.3.1 The Parties will agree the procedure for administering Reinsurance Business current at the time of termination. 
+10.3.2 The Parties will use all reasonable efforts to cooperate with each other to transfer any Reinsurance Business, if so required. 
+10.3.3 Where permissible, both the Parties will remain liable to perform their obligations in accordance with the terms of this Agreement in respect of all Reinsurance Business subject to this Agreement until all Reinsurance Business has expired or has otherwise been terminated. You Reinsurer shall be obligated to make all the payments due to us for the work already done till date of termination or expiration of the Agreement. 
+11. Records and Audits 
+11.1 We will retain such records and files created or held by us under this Agreement for such time as may be prescribed by any applicable law, code, or regulation. 
+11.2 We agree to allow you, on reasonable written notice and subject to data protection and confidentiality agreements acceptable to us, to inspect and to audit or inspect our records and files relating exclusively to this Agreement during reasonable business hours and, at your own expense, make and take away copies thereof. 
+11.3 In the event that you request us to carry out any functions or duties on your behalf, such as the appointment of loss adjusters, lawyers or others, or we otherwise act as an intermediary between you and your representatives or agents: 
+11.3.1 We accept your appointment or instructions on the basis that the information received by us in respect of a claim made upon any Insurance Business is disclosable to our Client. 
+11.3.2 all documentation and records created or received by us in the performance of such functions or duties shall be and remain your property f the Reinsurer, other than documents over which we have a proprietary commercial interest. 
+11.3.3 will take reasonable steps to retain, maintain and safeguard any of the documents in possession in accordance with any regulatory requirements which apply to you and of which we have notice; and 
+11.3.4 on termination of this Agreement for whatever reason and on reasonable written notice we will deliver up to you such documentation if requested except retention of such copies as required by the applicable laws. 
+11.3.5 The provisions of this clause shall not absolve your obligation to maintain records as required by the applicable laws. 
+11.3.6 We or our representatives, IRDAI or their representatives shall have the right to call for documents and explanations from you as may be required in accordance with cooperative laws. You shall extend necessary cooperation in providing such documents and information. 
+11.3.7 You shall extend necessary cooperation in providing the requisite information, documents, records and books as may be required by us, our, auditors or regulators from time to time. 
+12. Confidentiality 
+Each of the parties will treat information received from the other relating to this Agreement and to the Reinsurance Business as confidential and will not disclose it to any other person not entitled to receive such information except as may be necessary to fulfil their respective obligations in the conduct of the Reinsurance Business and except as may be required by law or regulatory authority. For the avoidance of doubt each Party shall be entitled to disclose such information where necessary to its Insurers or Reinsurers, actuaries, auditors, professional agents and advisers and other group companies and affiliates. This clause will not apply to information which was rightfully in the possession of such party prior to this Agreement, which is already public knowledge or becomes so at a future date (otherwise than as a result of a breach of this clause) or which is trivial or obvious or required to be disclosed by applicable laws or by an order of the court. 
+13. Variation and Assignment 
+This Agreement may be assigned or varied only in writing signed by both parties. 
+14. Rights of Third Parties 
+A person who is not a party to this Agreement has no right to enforce any term of this Agreement. 
+15. Dispute Resolution 
+15.1 The Parties to this Agreement are committed to resolving all disputes arising under it (whether such dispute arises before or after the termination of this Agreement) without the need for litigation and to allow as far as possible for commercial relationships to remain unaffected by disputes and therefore the parties: 
+15.1.1 will attempt in good faith to resolve any dispute or claim promptly through negotiations between respective senior executives of the parties who have the authority to settle the same. 
+15.1.3 if the matter has not been resolved by good faith negotiation within six months of the dispute arising, the parties will refer the dispute in accordance with clause 17 below. 
+16. Governing Law and Jurisdiction 
+This Agreement shall be governed by and construed in accordance with the laws of India. Any dispute arising out of or in connection with this Agreement shall be subject to the exclusive jurisdiction of the courts of Gurgaon. 
+17. Limitation of Liability 
+In no event shall we be liable for any indirect, incidental, special or consequential damages or any damages whatsoever including punitive or exemplary damages. It is agreed that our total liability under this Agreement shall not exceed the total remuneration/fees paid to us in preceding 12 (twelve) months arising from the date of claim. 
+Notwithstanding any other provisions of this Agreement, our liability shall only arise in case of fraud, gross negligence and misconduct and only such claims that are solely attributable to us. 
+18. Enforceability Clause 
+In the event any portion of this Agreement is found to be invalid or unenforceable, the remainder shall remain in full force and effect. 
+19. Service of Notices 
+Any notices to be given under this Agreement shall be sent in writing, by first class post, by hand, or facsimile to the Compliance Officer: [PERSON_SCRUBBED] office of the party to be served. The notice shall be deemed to have been served, if posted, at the expiration of two business days after posting and if by facsimile, or by hand, at the expiration of one business day after it was dispatched. 
+20. Force Majeure 
+Neither party shall be liable for any delay or non-performance of its obligations under this Agreement caused by an event beyond its control (a “Force Majeure Event”) provided that the party affected gives prompt notice in writing to the other party of such Force Majeure Event and uses all reasonable endeavours to continue to perform its obligations under the Agreement. Either party may terminate this Agreement if such Force Majeure Event continues for more than 3 months. 
+No Waiver 
+
+No waiver by one party of any breach by the other party of any term of this Agreement shall be construed as a continuing waiver or a waiver of any subsequent breach, nor shall any delay on the part of a party to exercise any right that it has or may have under this Agreement operate as a waiver of any breach by the other party. 
+23. Licenses and Permits 
+Each party shall obtain and maintain all licenses, permits, registrations and approvals required to perform its obligations under this Agreement. Each party shall promptly notify the other party of any suspension, revocation, or material modification of any such license, permit, registration or approval . 
+The Services that we will provide to you will be governed by the terms and conditions as stated hereinabove. These terms and conditions are binding upon your dealing with us for reinsurance business subject to any written agreement if executed between you and us 
+Last Update on: 16 May 2025 
+
+General Terms & Conditions For Purchase Order 
+1. Parties These terms represent the Agreement that governs the purchase of products and services from the Vendor/ You by the Company / Our / We/ Us. 
+2. Applicable laws All the Vendors engaged by Us are subjected to the provisions of the Insurance Act,1938, IRDA Act 1999, IRDAI (Insurance Broker) Regulations 2018, Rules, Regulations thereunder and any other law applicable to the services. 
+3. Outsourcing Services Performance Outsourcing services are to be performed using generally recognized best commercial practices and standards. You agree that We may provide prompt notice of any such service/products concerns and You will either re-perform any service that fails to meet this standard or provide the replacement of the product or repair/rectify the relevant defect as the case may be. If no resolution is reached, We are entitled to terminate the Services at Our sole discretion along with seeking additional legal remedies. 
+4. Invoices and Payments All payments in accordance with this Agreement shall be made upon receipt of invoice from You. Both Parties hereby agree that You shall be raising an invoice in Our name. All payments shall be made to You as per payment terms days from the date of receipt of undisputed invoice from You. All payments under this section shall be subject to taxes as per applicable laws. In case of any error or discrepancies with the invoice, You shall raise a rectified invoice in Our favour as required. 
+5. Confidentiality The “Receiving Party” understands that the “Disclosing Party have disclosed or may disclose “Confidential Information” i.e. any information provided to the Receiving Party by the Disclosing Party or any of its affiliates or advisers in connection with the services/products, in whatever form but excludes information that is or becomes public knowledge or is known by the Receiving Party before the date the information is disclosed to it by the Disclosing Party or any of its affiliates or advisers or is lawfully obtained by the Receiving Party. The Receiving Party undertakes: 
+(a) To keep the Confidential Information strictly and absolutely confidential and not to disclose it to anyone other than to those persons permitted and to use the Confidential Information only in connection with the Agreement. 
+(b) Not to copy or reproduce in any way (including without limitation, store in any computer or electronic system) any Confidential Information or any documents containing Confidential Information for purposes other than permitted purposes, without the Disclosing Party’s written consent. 
+(c) Maintain security policies, procedures and controls that will enable Us to protect confidentiality and security of clients’/ policyholders’ information. 
+(d) The Receiving Party agrees and undertakes that it will abide, and shall ensure that its representatives who have received unpublished price sensitive information, will abide with the securities Law(s) including but not limited to SEBI (Prohibition of Insider Trading) Regulation, 2015 for prevention of insider trading and/or any other applicable provisions of law relating to unpublished price sensitive information, as amended from time to time. 
+6. Data Protection You hereby agrees that You shall comply with Our data security requirements as prescribed by Us from time to time. You warrant that You shall comply with all applicable laws governing or relating to privacy, data security. You shall maintain and comply with security procedures that are consistent with applicable industry standards. 
+7. Intellectual Property Rights All rights, title and interest (including all copyrights, trademarks and intellectual property rights) that may be created or developed relating to the Services provided to Us shall be retained by Us. All existing IPR’s would continue to vest with the parties respectively. 
+8. Force Majeure Neither Party will be liable for performance delays nor for non-performance due to causes beyond its reasonable control. 
+9. Termination Either party may terminate this Agreement on written notice of 30 (thirty) days if the other fails to meet any material obligation and fails to remedy the breach within a reasonable period after being notified in writing of the details. We can terminate this Agreement anytime at our sole discretion by giving a written notice of 30 (thirty) days to You. Any terms in the Agreement which by their nature extend beyond termination or expiration of the Agreement will remain in effect until fulfilled and will apply to both Parties. Upon termination You shall provide all such assistance as required by Us in transferring the Services to another Vendor and handing back or destruction of any Confidential Information as required by Us. 
+10. Indemnity To the fullest extent permitted by applicable laws, You shall indemnify Us, including our directors, agents, representatives and affiliates, against all claims by third parties and resulting liabilities, losses, damages, costs and expenses (including reasonable external and internal legal costs) arising out of the (a) breach or alleged breach of terms and conditions of this Agreement or any further Agreements executed (b) as a result of use of provisions of Services/Products and (c) infringement or a third party’s intellectual property. 
+11. Business Continuity Plan You shall maintain a business continuity plan as per the nature of Services performed under this Agreement, describing measures that You shall implement to recover from a disaster. You shall include in each business continuity plan a plan for the recovery of critical technology systems, and procedures for restoring business operations at the primary location or at a designated recovery site for those critical technology systems, if necessary. You shall cooperate to establish a 
+12. Records You shall maintain records and reports of your activities carried out for Us under this Agreement, in the manner as mutually agreed upon by the Parties in accordance with the Applicable Laws. The same should be open for review by Us and Our regulator at all times. Any destruction of the records and reports shall be subject to seeking prior written approval from Us. 
+13. Review You shall allow Us or Our regulator or Our authorized representatives the right to: - 
+a) examine the books, records, information, systems and the internal control environment of the Vendor (or sub-contractor as applicable), to the extent that they relate to the service being performed for Us; and 
+b) access any internal audit reports or external audit findings of the Vendor that concern the service being performed for Us. 
+14. Subcontracting You shall not sub-contract the whole or a substantial portion of the Services. Where You intend to sub- contract the Services partially, You can do so only with Our prior written consent. In case subcontracting is approved by Us, You shall ensure that the subcontractor is bound by the provisions of this Agreement. 
+15. Related-Party transactions You confirm that You are not a Related Party under the meaning of the Companies Act, 2013 and any rules thereto and undertakes to disclose the same forthwith to Us in the event You become a Related Party. 
+16. Anti Bribery Each Party undertakes to comply with all applicable anti-bribery and anti-corruption laws, ensure the same from its personnel and agents, and promptly notify the other Party of any suspected breach thereof. 
+17. Prohibition of Insider Trading Both parties acknowledge and agree to comply with all applicable securities laws, including SEBI (Prohibition of Insider Trading) Regulations, 2015, with respect to any unpublished price sensitive information received under this Agreement. 
+18. General This Agreement represents our entire understanding with respect to its subject matter and supersedes any previous communication or agreements that may exist. The Agreement will be governed by the laws of India and the courts of Gurugram, Haryana will have exclusive jurisdiction in case of any disputes between the Parties. 
+Modified on: 24-Oct-2025 
+English हिंदी 
+Hindi 
+
+অসমীয়া 
+Assamese 
+
+বাংলা 
+Bengali 
+
+ब'र 
+Bodo 
+
+डोगरी 
+Dogri 
+
+ગુજરાતી 
+Gujarati 
+
+ಕನ್ನಡ 
+Kannada 
+
+کشمیری 
+Kashmiri 
+
+कोंकणी 
+Konkani 
+
+मैथिली 
+Maithili 
+
+മലയാളം 
+Malayalam 
+
+Manipuri 
+
+मराठी 
+Marathi 
+
+नेपाली 
+Nepali 
+
+ଓଡିଆ 
+Oriya 
+
+ਪੰਜਾਬੀ 
+Punjabi 
+
+संस्कृत 
+Sanskrit 
+
+Santali 
+
+سنڌي 
+Sindhi 
+
+தமிழ் 
+Tamil 
+
+తెలుగు 
+Telugu 
+
+اردو 
+Urdu 
+
+Disclaimer: In the event of any discrepancy or conflict in the translated version, the English version will prevail over the translation. 
+Introduction At Policybazaar Insurance Brokers Pvt. Ltd. (hereinafter referred to as “Policybazaar”, “we”, “us”, or “our”), we use cookies and similar technologies to enhance your experience on our website, provide personalized services, and analyze how our site is used. This Cookie notice explains what cookies are, how we use them, and how you can manage your cookie preferences. By using our website, you consent to the use of cookies as described in this notice, subject to your ability to manage or disable them as outlined below. 
+1. What Are Cookies? Cookies are small text files placed on your device (computer, smartphone, or tablet) when you visit a website. They help websites remember your preferences, improve functionality, and collect information about how you interact with the website. Other technologies, such as pixel tags, web beacons, and local storage, may also be used for similar purposes and are included in this notice when we refer to "cookies". 
+2. Cookies We Use The following cookies are used on our website: 
+a. Mandatory Cookies These cookies are essential for the website to function properly. These cookies make your browsing experience reliable and hassle-free, allowing you to use important website features securely, without collecting information for marketing purposes or tracking your activity on other websites. 
+b. Optional Cookies Optional cookies help us improve and personalize your experience by understanding how you use our website and remembering your preferences. These cookies also enable us to assess and enhance the overall performance of our content and services. You can manage or disable these cookies through your browser settings. 
+3. Changes to this document Policybazaar reserves the right to revise this Cookie Notice from time to time as per the organization's needs or to abide by regulations, by posting notice of the amendment as appropriate. We encourage you to review this notice periodically. 
+4. Contact Us If you have questions about our use of cookies or this notice , please contact us at: 
+Policybazaar Insurance Brokers Private Limited Email: [EMAIL_1] Address: Plot No. 119, Sector 44, Gurugram, Haryana 122001, India For more information on how we handle your personal data, please refer to our Privacy Notice. 
+Modified on: 06-03-2026 
+
+Insurance 
+General Insurance Car Insurance 
+Bike insurance 
+Motor Insurance 
+Third Party Car Insurance 
+Third Party Bike Insurance 
+Travel Insurance 
+Commercial Vehicle Insurance 
+
+Life Insurance Life Insurance 
+Life Insurance Calculator 
+Life Insurance Companies 
+Life Insurance for Parents 
+Whole Life Insurance 
+Life Insurance for NRI 
+Income Replacement 
+
+Term Insurance Term Insurance 
+Best Term Insurance Plan 
+Term Insurance for NRI 
+Best Term Insurance Plan for 1 Crore 
+Term Insurance for HNI 
+Term Insurance with Return of Premium 
+Term Insurance for Women 
+What is Term Insurance 
+Term Life Insurance Benefits 
+
+Investment Investment Plans 
+Investment Plans for NRIs 
+Child Plans 
+Gift City Investment 
+Pension Plans 
+ULIP Plans 
+Best ULIP Plans 
+Money Back Policy 
+Endowment Policy 
+Guaranteed Return Plans 
+LIC 
+Tax Saving Plans 
+Saving Plan 
+
+Health Insurance Health Insurance 
+Health Insurance for Family 
+Senior Citizen Health Insurance 
+Health Insurance for Parents 
+Best Health Insurance Plans 
+Maternity Insurance 
+Mediclaim Policy 
+Critical Illness Insurance 
+
+Business Insurance Group Health Insurance 
+Marine Insurance 
+Workmen Compensation Insurance 
+General Liability Insurance 
+Fire Insurance 
+Professional Indemnity Insurance 
+Doctors Indemnity Insurance 
+Surety Bond 
+Contractors Plant & Machinery Insurance 
+Contractors All Risk Insurance 
+Directors & Officers Insurance 
+Cyber Insurance 
+Cyber Retail Insurance 
+
+Other Insurance Home Insurance 
+Cancer Insurance 
+Home Loan Insurance 
+Home Loan EMI Calculator 
+
+Calculators 
+Investment Calculators NPS Calculator 
+Compound Interest Calculator 
+
+Fitness Calculators BMI Calculator 
+Ideal Weight Calculator 
+Calorie Calculator 
+BMR Calculator 
+Body Fat Calculator 
+Ovulation Calculator 
+Pregnancy Calculator 
+Pregnancy Conception Calculator 
+Pregnancy Weight Gain Calculator 
+Due Date Calculator 
+Macro Calculator 
+
+Income Tax Calculator 
+Term Insurance Calculator 
+EMI Calculator 
+LIC Calculator 
+Life Insurance Calculator 
+Health Insurance Calculator 
+Travel Insurance Calculator 
+Car Insurance Calculator 
+Bike Insurance Calculator 
+Resources 
+Articles 
+Customer reviews 
+Insurance companies 
+Awards 
+PB Learn 
+Consumer Insights 
+Company 
+About Us 
+Sitemap 
+Careers 
+Legal & Admin policies 
+ISNP 
+Contact us 
+Verify your advisor 
+Investor Relations 
+Payment Methods 
+
+Secured With 
+Follow us on 
+
+Policybazaar Insurance Brokers Private Limited CIN: U74999HR2014PTC053454 Registered Office - Plot No.119, Sector - 44, Gurugram - 122001, Haryana Tel no. : 0124-4218302 Email ID: [EMAIL_2] 
+Policybazaar Insurance Brokers Private Limited is registered as a Composite Broker | Registration No. 742, Registration Code No. IRDA/ DB 797/ 19, Valid till 09/06/2027, License category- Composite Broker 
+Visitors are hereby informed that their information submitted on the website may be shared with insurers.Product information is authentic and solely based on the information received from the insurers. 
+BEWARE OF SPURIOUS PHONE CALLS AND FICTITIOUS / FRAUDULENT OFFERS IRDAI or its officials do not involve in activities like selling insurance policies, announcing bonus or investment of premiums. Public receiving such phone calls are requested to lodge a police complaint. 
+© Copyright 2008-2026 policybazaar.com. All Rights Reserved. 
+Please Register 
++91 Do not upload Aadhar Card 
+File should be less than 10 MB Valid format jpg, Jpeg, png, pdf 
+
+Register Bug Bounty Guidelines Bug Bounty Agreement X

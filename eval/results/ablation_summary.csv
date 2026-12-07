@@ -1,0 +1,5 @@
+config,total_clauses,verified_count,verified_rate_pct,first_try,regen_1,regen_2,regen_3,never_passed,avg_llm_calls,avg_latency_ms,hinglish_tested,hinglish_pass_rate_pct
+plain,5,0,0,0,0,0,0,5,2,2571.4,5,100
+verify_only,5,2,40,2,0,0,0,3,2,7389,2,100
+full_same_model,5,4,80,0,3,1,0,1,4.4,44018,4,100
+full_cross_model,5,4,80,1,1,0,2,1,5.2,35190.4,4,100

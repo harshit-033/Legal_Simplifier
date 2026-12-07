@@ -1,0 +1,47 @@
+{
+  "base_clean_items": 60,
+  "total_corrupted_cases": 240,
+  "total_evaluated_cases": 300,
+  "with_semantic_judge": false,
+  "confusion_matrix": {
+    "tp": 234,
+    "fp": 0,
+    "tn": 60,
+    "fn": 6
+  },
+  "metrics": {
+    "precision_pct": 100,
+    "recall_catch_rate_pct": 97.5,
+    "accuracy_pct": 98
+  },
+  "per_category": [
+    {
+      "category": "swapped_clause_id",
+      "total": 60,
+      "caught": 60,
+      "missed": 0,
+      "catch_rate_pct": 100
+    },
+    {
+      "category": "altered_numeric_amount",
+      "total": 60,
+      "caught": 60,
+      "missed": 0,
+      "catch_rate_pct": 100
+    },
+    {
+      "category": "flipped_negation_modal",
+      "total": 60,
+      "caught": 54,
+      "missed": 6,
+      "catch_rate_pct": 90
+    },
+    {
+      "category": "fabricated_sentence",
+      "total": 60,
+      "caught": 60,
+      "missed": 0,
+      "catch_rate_pct": 100
+    }
+  ]
+}

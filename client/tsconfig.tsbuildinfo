@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/api/documentsApi.ts","./src/components/ClauseAnalysisCard.tsx","./src/components/OriginalClausesPanel.tsx","./src/components/PrintReportView.tsx","./src/components/SemanticBadge.tsx","./src/components/SummaryHeader.tsx","./src/components/UploadPanel.tsx"],"version":"5.9.3"}

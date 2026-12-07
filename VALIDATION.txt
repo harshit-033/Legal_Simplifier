@@ -1,0 +1,61 @@
+LEGAL DOCUMENT SIMPLIFIER - PRE-SUBMISSION VALIDATION SUMMARY
+Date: 2026-12-07
+Mode: Post-Hardening Verification (live MongoDB F-13 PASS, P1/P2 fixes, n=5 ablation verified)
+
+OVERALL VERDICT: READY (Live Software Demo) / BLOCKED (Final Academic Paper & Report Submission pending Human Audit + Full N=150 Ablation)
+
+=== SUITE 1: REPO HYGIENE, DEPENDENCIES & BUILDS ===
+- Git Status: PASS (git init completed; .env and server/.env verified ignored by .gitignore)
+- .gitignore: PASS (excludes .env, node_modules/, .venv/, logs/, tmp/, uploads/, dump/, *.bson, *.archive)
+- Secrets Scan: CLEAN_NO_LEAKED_KEYS (0 hardcoded OpenAI/Groq/Gemini/MongoDB URIs outside .env)
+- nlp-service compileall: PASS (exit 0)
+- nlp-service pytest: PASS (16 passed, 1 warning in 1.28s)
+- nlp-service deps (uv pip check): PASS (51 packages compatible)
+- server syntax check (npm run build): PASS (exit 0)
+- server Jest (npm test): PASS (14 passed, 14 total in 1.996s)
+- server npm audit --omit=dev: PASS (0 vulnerabilities)
+- client build (tsc -b && vite build): PASS (dist/ built in 1.04s, exit 0)
+- client npm audit --omit=dev: PASS (0 vulnerabilities)
+
+=== SUITE 2: NLP MICROSERVICE (http://127.0.0.1:8000) ===
+- GET /health: PASS (200 ok)
+- Multi-page PDF & DOCX tables/cross-refs: PASS (PDF 2 pages, 2 clauses, 1 table, xrefs=['Clause 2', 'Section 3.1']; DOCX 2 clauses, 1 table)
+- Unnumbered ToS fallback (POST /process/text): PASS (4 chunks, max_len=593 <= 1000)
+- Oversized file (>10 MB): PASS (HTTP 413)
+- Spoofed .pdf & encrypted PDF: PASS (HTTP 422 cleanly, no stack trace)
+- White-on-white + 2.0pt microtext PDF: PASS (flagged WHITE_ON_WHITE_TEXT & MICROTEXT_FONT Page 1; hidden text stripped)
+- Indian PII masking + legal amounts: PASS (EMAIL, PAN, IFSC, BANK_ACC, AADHAAR, PHONE, PERSON, ADDRESS masked; Rs. 5,00,000 & Clause 12.1 preserved; leaked_any=False)
+- token_map & stdout logging: PASS (metadata counts only in task-706.log)
+
+=== SUITE 3: BACKEND, HYBRID VERIFIER & PIPELINE (http://localhost:4000) ===
+- GET /api/health: PASS (200 ok; generator=openai_compatible/openai/gpt-oss-120b; judge=gemini/gemini-3.5-flash-lite; mongoConnected=true)
+- Upload (zero_retention=true) -> Process -> GET -> DELETE -> GET(404): PASS (verified=true, hinglish_ok=true, masked_ok=true, clauses_stored_len=0, deleted->404)
+- Invalid/missing API keys degradation: PASS (returned unverified with final_english=null after 4 attempts, no crash)
+- Direct MongoDB zero_retention query (F-13): PASS (verified on legal-mongo 127.0.0.1:27017 via mongosh: zero_retention=true stored clauses=[] and 0 clauseruns; zero_retention=false stored redacted clauses and 1 clauserun)
+
+=== SUITE 4: WEB & GENAI SECURITY ===
+- Server Helmet CSP/nosniff/no-referrer/COEP: PASS
+- Server Cache-Control header: PASS (Cache-Control: no-store, no-cache, must-revalidate, private; Pragma: no-cache)
+- Production frontend security headers: PASS (deploy/nginx.conf enforces strict HTTP CSP without 'unsafe-inline', nosniff, no-referrer, X-Frame-Options)
+- Origin enforcement (https://evil.example.com): PASS (403 on POST/DELETE)
+- Rate limiter (62 req burst): PASS (429 at request #61, limit=60)
+- Prompt isolation tags (<UNTRUSTED_*>): PASS (generator.js, verifier.js, hinglish.js)
+- Server logs PII check: PASS (metadata only in server logs)
+- Client XSS sink grep: PASS (0 hits across client/src/)
+- Upload raw_text omission: PASS (POST /api/documents/upload and GET /api/documents/:id omit raw_text and return masked_text)
+
+=== SUITE 5: HEADLESS CHROMIUM UI AUDIT (http://localhost:5173) ===
+- Clean contract upload & PII drawer: PASS (3 PII tokens: PAN, PHONE, PERSON; Clean status)
+- Split workspace & verification: PASS (100% Verified, 0.00 avg retries, Ref scroll/highlight, Hinglish toggle)
+- Desktop (1440px) & Mobile (390px) overflow: PASS (0 horizontal overflow; print preview verified)
+- Adversarial white-on-white + XSS payload (<img onerror>): PASS (quarantined, escaped, Security Warning badge, window.__xss=false, 0 consoleErrors, 0 pageErrors)
+- Network log check (audit-verify-network + post-fix Jest test): PASS on /process (0 PII leaked & 0 HTTP>=400 errors; /upload raw_text omission fixed post-capture in documents.js & verified via Jest)
+
+=== SUITE 6: RESEARCH EVALUATION & DOCS CONSISTENCY ===
+- eval/results/corruption_report.json (N=300): WARN (post-fix run: Precision 100%, Recall 97.5%, Accuracy 98%, Negation catch 90%; .docx cites prior 97.08%/97.67%/88.33% snapshot)
+- eval/security/redteam_report.json (N=40): PASS (Hidden-Text 100%, ASR Unprotected 16.67% -> Hardened 0%, PII P/R 100%, Tables 100% - matches .docx)
+- eval/results/ablation_results.json: WARN [P0] (updated from n=2 to verified n=5 sanity run: plain 0%, verify_only 40%, full_same_model 80%, full_cross_model 80%; full N=150 run still needed)
+- eval/results/kappa_summary.json: FAIL [P0] (missing file; human annotation pending)
+- docs/figures/*.png: WARN [P0] (fig_retry_distribution.png & fig_security_asr.png verified at 300 DPI; fig_hallucination_comparison.png missing)
+- docs/*.docx placeholder check: WARN [P0] ([TO FILL]=0 in both .docx, but 8 & 9 "Pending Human Audit" markers remain)
+
